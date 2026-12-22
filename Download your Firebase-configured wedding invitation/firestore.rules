@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signedIn() { return request.auth != null; }
+  function editor() { return signedIn() && exists(/databases/$(database)/documents/editors/$(request.auth.uid)) && get(/databases/$(database)/documents/editors/$(request.auth.uid)).data.active == true; }
+  match /editors/{uid} {
+   allow read: if signedIn() && request.auth.uid == uid;
+   allow write: if false; // Admin grants access via Firebase Console or Admin SDK only.
+  }
+  match /invitations/{id} {
+   allow read: if resource.data.published == true || (editor() && resource.data.ownerUid == request.auth.uid);
+   allow create: if editor() && request.resource.data.ownerUid == request.auth.uid && request.resource.data.keys().hasOnly(['groom','bride','blessing1','blessing2','dateLabel','timeLabel','startLocal','venue','address','map','events','photos','ownerUid','published','updatedAt']);
+   allow update: if editor() && resource.data.ownerUid == request.auth.uid && request.resource.data.ownerUid == resource.data.ownerUid;
+   allow delete: if false;
+  }
+ }
+}
