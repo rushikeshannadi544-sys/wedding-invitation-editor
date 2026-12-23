@@ -5,60 +5,58 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#fbf5e6">
-  <link rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234A1A1C'/%3E%3Ctext x='32' y='42' font-family='Georgia' font-style='italic' font-size='26' text-anchor='middle' fill='%23E8C77E'%3EN%26amp;A%3C/text%3E%3C/svg%3E">
+
   <title>Nithish &amp; Akhila · Wedding Invitation</title>
+
   <meta name="description"
-    content="You are warmly invited to the wedding of Nithish &amp; Akhila — 24th December 2026, KSL Convention, Karimnagar.">
-  <meta property="og:title" content="Nithish &amp; Akhila · Wedding Invitation">
-  <meta property="og:description" content="24th December 2026 · KSL Convention, Karimnagar">
-  <script>document.documentElement.classList.add('js');</script>
+    content="You are warmly invited to the wedding of Nithish & Akhila.">
+
+  <meta property="og:title"
+    content="Nithish & Akhila · Wedding Invitation">
+
+  <meta property="og:description"
+    content="24th December 2026 · KSL Convention, Karimnagar">
+
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link
     href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Hind:wght@500;600&display=swap"
     rel="stylesheet">
 
   <style>
-    /* ==========================================================================
-   NITHISH & AKHILA · WEDDING INVITATION
-   Mobile-first. Every card is a 9:16 "printed card"; all sizes inside a card
-   are in cqw (1cqw = 1% of that card's width) so the layout scales perfectly.
-   ========================================================================== */
     :root {
       --paper: #fbf5e6;
-      /* cream paper */
       --page: #e9dfc6;
-      /* page behind the cards */
       --ink: #37351b;
-      /* olive ink */
       --ink-soft: #4d422e;
-      /* softer brown-olive for small text */
       --gold: #a3804b;
-      /* gold accent */
       --gold-soft: #c9ae8a;
-      --display: 'Cinzel Decorative', 'Cinzel', 'Trajan Pro', Georgia, serif;
-      --text: 'Cormorant Garamond', 'EB Garamond', Garamond, Georgia, serif;
-      --deva: 'Hind', 'Noto Sans Devanagari', 'Mukta', 'Nirmala UI', sans-serif;
-      /* card width: full phone width, but never taller than the screen */
+      --display: 'Cinzel Decorative', Georgia, serif;
+      --text: 'Cormorant Garamond', Georgia, serif;
+      --deva: 'Hind', sans-serif;
       --cw: min(100vw, calc(100vh * 9 / 16));
     }
 
-    @supports (height:100svh) {
+    @supports (height: 100svh) {
       :root {
-        --cw: min(100vw, calc(100svh * 9 / 16))
+        --cw: min(100vw, calc(100svh * 9 / 16));
       }
     }
 
     * {
       box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent
+      -webkit-tap-highlight-color: transparent;
     }
 
     html {
       background: var(--page);
       scroll-behavior: smooth;
-      -webkit-text-size-adjust: 100%
+      -webkit-text-size-adjust: 100%;
     }
 
     body {
@@ -70,18 +68,22 @@
       flex-direction: column;
       align-items: center;
       gap: max(8px, 1.6vw);
-      padding-bottom: env(safe-area-inset-bottom)
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    body.noscroll {
+      overflow: hidden;
     }
 
     img {
       display: block;
       max-width: none;
       user-select: none;
-      -webkit-user-drag: none
+      -webkit-user-drag: none;
     }
 
     a {
-      color: inherit
+      color: inherit;
     }
 
     button {
@@ -90,76 +92,24 @@
       background: none;
       border: 0;
       padding: 0;
-      cursor: pointer
+      cursor: pointer;
     }
 
-    /* ---------- the 9:16 card ---------- */
     .card {
       position: relative;
       width: var(--cw);
-      aspect-ratio: 9/16;
+      aspect-ratio: 9 / 16;
       overflow: hidden;
       background: var(--paper);
       container-type: inline-size;
       box-shadow: 0 .6cqw 3cqw rgba(80, 58, 20, .18);
-      isolation: isolate
-    }
-
-    .card>.abs,
-    .card .abs {
-      position: absolute
+      isolation: isolate;
     }
 
     .art {
       position: absolute;
       pointer-events: none;
-      height: auto
-    }
-
-    .center {
-      position: absolute;
-      left: 0;
-      right: 0;
-      text-align: center
-    }
-
-    .ink {
-      color: var(--ink)
-    }
-
-    .gold {
-      color: var(--gold)
-    }
-
-    .display {
-      font-family: var(--display);
-      font-weight: 400;
-      color: var(--ink);
-      line-height: 1.05;
-      letter-spacing: .01em
-    }
-
-    .small {
-      font-family: var(--text);
-      color: var(--ink-soft);
-      font-weight: 500;
-      line-height: 1.28
-    }
-
-    .ital {
-      font-style: italic;
-      font-weight: 500
-    }
-
-    .caps {
-      text-transform: uppercase;
-      letter-spacing: .2em;
-      color: var(--gold);
-      font-weight: 600
-    }
-
-    .nowrap {
-      white-space: nowrap
+      height: auto;
     }
 
     [data-fit] {
@@ -168,169 +118,109 @@
       max-width: none;
       margin-left: auto;
       margin-right: auto;
-      white-space: nowrap
+      white-space: nowrap;
     }
 
-    /* ---------- reveal animations (triggered when a card scrolls into view) ---------- */
+    /* ANIMATIONS */
+
     .js .card:not(.in) .a {
-      opacity: 0
+      opacity: 0;
     }
 
     .card.in .a {
       animation-duration: 1s;
       animation-fill-mode: both;
       animation-timing-function: cubic-bezier(.2, .7, .2, 1);
-      animation-delay: var(--d, 0s)
+      animation-delay: var(--d, 0s);
     }
 
     .card.in .a-rise {
-      animation-name: rise
+      animation-name: rise;
     }
 
     .card.in .a-fade {
       animation-name: fade;
-      animation-duration: 1.4s
+      animation-duration: 1.4s;
     }
 
     .card.in .a-grow {
       animation-name: grow;
-      animation-duration: 1.5s
+      animation-duration: 1.5s;
     }
 
     .card.in .a-growr {
       animation-name: growr;
-      animation-duration: 1.5s
-    }
-
-    .card.in .a-drop {
-      animation-name: drop;
-      animation-duration: 1.7s;
-      animation-timing-function: cubic-bezier(.3, 1.25, .5, 1)
+      animation-duration: 1.5s;
     }
 
     .card.in .a-lotus {
       animation-name: lotus;
-      animation-duration: 1.6s
+      animation-duration: 1.6s;
     }
 
     @keyframes rise {
       from {
         opacity: 0;
-        transform: translateY(4cqw)
+        transform: translateY(4cqw);
       }
 
       to {
         opacity: 1;
-        transform: none
+        transform: none;
       }
     }
 
     @keyframes fade {
       from {
-        opacity: 0
+        opacity: 0;
       }
 
       to {
-        opacity: 1
+        opacity: 1;
       }
     }
 
     @keyframes grow {
       from {
         opacity: 0;
-        transform: scale(.55) rotate(-4deg)
+        transform: scale(.55) rotate(-4deg);
       }
 
       to {
         opacity: 1;
-        transform: none
+        transform: none;
       }
     }
 
     @keyframes growr {
       from {
         opacity: 0;
-        transform: scale(.55) rotate(4deg)
+        transform: scale(.55) rotate(4deg);
       }
 
       to {
         opacity: 1;
-        transform: none
-      }
-    }
-
-    @keyframes drop {
-      0% {
-        opacity: 0;
-        transform: translateY(-100%)
-      }
-
-      30% {
-        opacity: 1
-      }
-
-      100% {
-        opacity: 1;
-        transform: none
+        transform: none;
       }
     }
 
     @keyframes lotus {
       from {
         opacity: 0;
-        transform: translateY(32%) scale(.92)
+        transform: translateY(32%) scale(.92);
       }
 
       to {
         opacity: 1;
-        transform: none
+        transform: none;
       }
     }
 
-    .tl {
-      transform-origin: 0 0
-    }
+    /* PAGE 1: GANESH */
 
-    .tr {
-      transform-origin: 100% 0
-    }
-
-    .bl {
-      transform-origin: 0 100%
-    }
-
-    .br {
-      transform-origin: 100% 100%
-    }
-
-    .swing {
-      transform-origin: 50% 0;
-      animation: swing 5.5s ease-in-out 2s infinite
-    }
-
-    @keyframes swing {
-
-      0%,
-      100% {
-        transform: rotate(-1.1deg)
-      }
-
-      50% {
-        transform: rotate(1.1deg)
-      }
-    }
-
-    /* ==========================================================================
-   1 · SHRI GANESH
-   The artwork is shown exactly as in the PDF (no blur, no fade). Ganesha is lifted
-   and slightly reduced by a second copy of the same picture laid over the first.
-     --gy : how far Ganesha moves UP      (0cqw = original position)
-     --gs : Ganesha's size                (1 = original size)
-   Set  --gy:0cqw; --gs:1  to see the untouched artwork.
-   ========================================================================== */
     .ganesh {
       --gy: 6cqw;
-      --gs: .95
+      --gs: .95;
     }
 
     .ganesh .bg {
@@ -338,7 +228,7 @@
       inset: 0;
       width: 100%;
       height: 100%;
-      object-fit: cover
+      object-fit: cover;
     }
 
     .ganesh .gan {
@@ -350,50 +240,22 @@
       pointer-events: none;
       transform-origin: 50% 43.3%;
       transform: translateY(calc(var(--gy) * -1)) scale(var(--gs));
-      -webkit-mask-image: linear-gradient(to right, transparent 11%, #000 17%, #000 78%, transparent 81%), linear-gradient(to bottom, transparent 20%, #000 23.6%, #000 67.5%, transparent 71%);
+
+      -webkit-mask-image:
+        linear-gradient(to right,
+          transparent 11%, #000 17%, #000 78%, transparent 81%),
+        linear-gradient(to bottom,
+          transparent 20%, #000 23.6%, #000 67.5%, transparent 71%);
+
       -webkit-mask-composite: source-in;
-      mask-image: linear-gradient(to right, transparent 11%, #000 17%, #000 78%, transparent 81%), linear-gradient(to bottom, transparent 20%, #000 23.6%, #000 67.5%, transparent 71%);
-      mask-composite: intersect
-    }
 
-    /* blessings under Ganesha */
-    .ganesh .blessing {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 103cqw;
-      text-align: center;
-      text-shadow: 0 0 1.4cqw rgba(251, 245, 230, .9)
-    }
+      mask-image:
+        linear-gradient(to right,
+          transparent 11%, #000 17%, #000 78%, transparent 81%),
+        linear-gradient(to bottom,
+          transparent 20%, #000 23.6%, #000 67.5%, transparent 71%);
 
-    .ganesh .blessing .bl-lbl {
-      margin: 0;
-      font-style: italic;
-      font-weight: 600;
-      font-size: 3.5cqw;
-      line-height: 1.2;
-      color: var(--ink-soft)
-    }
-
-    .ganesh .blessing .bl-nm {
-      margin-top: 1.6cqw;
-      font-family: var(--display);
-      font-weight: 400;
-      font-size: 5cqw;
-      line-height: 1.1;
-      color: var(--ink)
-    }
-
-    .ganesh .blessing .bl-and {
-      margin: 1.3cqw 0 0;
-      font-weight: 700;
-      font-size: 2.4cqw;
-      letter-spacing: .3em;
-      color: var(--gold)
-    }
-
-    .ganesh .blessing .bl-and+.bl-nm {
-      margin-top: 1.3cqw
+      mask-composite: intersect;
     }
 
     .ganesh .om {
@@ -407,7 +269,6 @@
       font-size: 5.15cqw;
       color: #63412c;
       line-height: 1.3;
-      letter-spacing: .01em
     }
 
     .ganesh .shloka {
@@ -420,12 +281,12 @@
       font-weight: 600;
       font-size: 3.35cqw;
       color: #63412c;
-      line-height: 1.6
+      line-height: 1.6;
     }
 
     .ganesh .shloka .ln {
       display: block;
-      white-space: nowrap
+      white-space: nowrap;
     }
 
     .w {
@@ -433,33 +294,59 @@
       opacity: 0;
       transform: translateY(.8cqw);
       filter: blur(.5cqw);
-      transition: opacity .9s ease, transform .9s ease, filter .9s ease;
-      transition-delay: calc(var(--i) * .3s + .5s)
+      transition:
+        opacity .9s ease,
+        transform .9s ease,
+        filter .9s ease;
+      transition-delay: calc(var(--i) * .3s + .5s);
     }
 
-    .card.in .w {
-      opacity: 1;
-      transform: none;
-      filter: none
-    }
-
+    .card.in .w,
     html:not(.js) .w {
       opacity: 1;
       transform: none;
-      filter: none
+      filter: none;
     }
 
-    /* ==========================================================================
-   2 · THE SCROLL
-   --band-top / --band-bot = the free space between the top flower and the bottom flower.
-   The scroll sits in the middle of that band, and when it unrolls it grows evenly
-   upwards and downwards so it finishes exactly in the middle of the flowers.
-   (If you change the flower sizes below, change these two numbers too:
-    top flower height  = width x 0.539    bottom flower top = 177.8 - width x 1.036)
-   ========================================================================== */
+    .ganesh .blessing {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 103cqw;
+      text-align: center;
+      text-shadow: 0 0 1.4cqw rgba(251, 245, 230, .9);
+    }
+
+    .ganesh .bl-lbl {
+      margin: 0;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 3.5cqw;
+      color: var(--ink-soft);
+    }
+
+    .ganesh .bl-nm {
+      display: block;
+      margin-top: 1.6cqw;
+      font-family: var(--display);
+      font-size: 5cqw;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .ganesh .bl-and {
+      margin: 1.3cqw 0 0;
+      font-weight: 700;
+      font-size: 2.4cqw;
+      letter-spacing: .3em;
+      color: var(--gold);
+    }
+
+    /* PAGE 2: WEDDING SCROLL */
+
     .scroll-card {
       --band-top: 21.6cqw;
-      --band-bot: 134.3cqw
+      --band-bot: 134.3cqw;
     }
 
     .scroll-card .scroll {
@@ -468,14 +355,20 @@
       width: 76.03cqw;
       cursor: pointer;
       outline: none;
-      -webkit-user-select: none;
       user-select: none;
-      top: calc((var(--band-top) + var(--band-bot) - 41cqw) / 2);
-      transition: top 1.7s cubic-bezier(.65, .05, .25, 1)
+
+      top: calc(
+        (var(--band-top) + var(--band-bot) - 41cqw) / 2
+      );
+
+      transition: top 1.7s cubic-bezier(.65, .05, .25, 1);
     }
 
     .scroll-card.open .scroll {
-      top: calc((var(--band-top) + var(--band-bot) - var(--h-open, 98cqw) - 12.6cqw) / 2)
+      top: calc(
+        (var(--band-top) + var(--band-bot) -
+        var(--h-open, 98cqw) - 12.6cqw) / 2
+      );
     }
 
     .scroll-card .rod {
@@ -483,37 +376,95 @@
       height: auto;
       position: relative;
       z-index: 3;
-      filter: drop-shadow(0 .5cqw .8cqw rgba(70, 45, 10, .18))
+      filter: drop-shadow(
+        0 .5cqw .8cqw rgba(70, 45, 10, .18)
+      );
     }
 
     .scroll-card .rod-bottom {
-      margin-top: -1.4cqw
+      margin-top: -1.4cqw;
     }
 
     .scroll-card .paper {
       position: relative;
       z-index: 2;
+
       margin: -1cqw 0 0 6.44cqw;
+
       width: 62.8cqw;
       height: 28.4cqw;
+
       overflow: hidden;
-      background: linear-gradient(180deg, #fdf8ea, #fefaee 14%, #fefaee);
+
+      background: linear-gradient(
+        180deg,
+        #fdf8ea,
+        #fefaee 14%,
+        #fefaee
+      );
+
       border-left: .2cqw solid #eddcc8;
       border-right: .2cqw solid #eddcc8;
-      box-shadow: inset 0 1.6cqw 1.8cqw -1cqw rgba(90, 60, 20, .22);
-      transition: height 1.7s cubic-bezier(.65, .05, .25, 1)
+
+      box-shadow:
+        inset 0 1.6cqw 1.8cqw -1cqw
+        rgba(90, 60, 20, .22);
+
+      transition:
+        height 1.7s cubic-bezier(.65, .05, .25, 1);
     }
 
     .scroll-card.open .paper {
-      height: var(--h-open, 98cqw)
+      height: var(--h-open, 98cqw);
     }
 
-    .scroll-card .mono {
+    /* DECORATIVE DYNAMIC MONOGRAM */
+
+    .scroll-card .wedding-monogram {
       position: absolute;
-      left: 19.33cqw;
       top: 1.6cqw;
-      width: 25.34cqw;
-      height: auto
+      left: 50%;
+      transform: translateX(-50%);
+
+      width: 32cqw;
+      height: 21cqw;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 17cqw;
+      font-weight: 500;
+      line-height: 1;
+      letter-spacing: -2.5cqw;
+
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .wedding-monogram .monogram-first,
+    .wedding-monogram .monogram-second {
+      display: inline-block;
+    }
+
+    .wedding-monogram .monogram-first {
+      transform: translateX(.5cqw);
+    }
+
+    .wedding-monogram .monogram-second {
+      transform: translateX(-.5cqw);
+    }
+
+    .wedding-monogram .monogram-leaf {
+      position: absolute;
+      top: -1cqw;
+      right: 0;
+
+      font-size: 5cqw;
+      letter-spacing: normal;
+      color: #b58a43;
+      transform: rotate(-35deg);
     }
 
     .scroll-card .reveal {
@@ -521,20 +472,24 @@
       left: 0;
       right: 0;
       top: 25.6cqw;
+
       text-align: center;
-      padding: 0 2cqw 3.4cqw
+      padding: 0 2cqw 3.4cqw;
     }
 
-    .scroll-card .reveal>* {
+    .scroll-card .reveal > * {
       opacity: 0;
       transform: translateY(2.4cqw);
-      transition: opacity .9s ease, transform .9s ease
+
+      transition:
+        opacity .9s ease,
+        transform .9s ease;
     }
 
-    .scroll-card.open .reveal>* {
+    .scroll-card.open .reveal > * {
       opacity: 1;
       transform: none;
-      transition-delay: calc(.7s + var(--k) * .22s)
+      transition-delay: calc(.7s + var(--k) * .22s);
     }
 
     .scroll-card .lbl {
@@ -544,7 +499,7 @@
       font-size: 3.1cqw;
       letter-spacing: .2em;
       color: var(--gold);
-      text-transform: uppercase
+      text-transform: uppercase;
     }
 
     .scroll-card .nm {
@@ -553,12 +508,11 @@
       font-weight: 400;
       color: var(--ink);
       font-size: 6.4cqw;
-      line-height: 1.08
+      line-height: 1.08;
     }
 
-    .scroll-card .nm+.and+.nm,
-    .scroll-card .and+.nm {
-      margin-top: .8cqw
+    .scroll-card .and + .nm {
+      margin-top: .8cqw;
     }
 
     .scroll-card .and {
@@ -567,7 +521,7 @@
       font-weight: 600;
       font-size: 3cqw;
       letter-spacing: .3em;
-      color: var(--gold)
+      color: var(--gold);
     }
 
     .datepill {
@@ -575,56 +529,58 @@
       flex-direction: column;
       align-items: center;
       gap: .2cqw;
+
       margin-top: 3.6cqw;
       padding: 1.9cqw 4.4cqw 1.7cqw;
+
       border-radius: 3.6cqw;
       border: .25cqw solid #cdb490;
+
       background: rgba(255, 255, 255, .55);
-      box-shadow: 0 .4cqw 1.4cqw rgba(120, 90, 40, .12);
+
+      box-shadow:
+        0 .4cqw 1.4cqw rgba(120, 90, 40, .12);
+
       font-family: var(--text);
-      color: var(--ink)
+      color: var(--ink);
     }
 
     .datepill .d {
       display: flex;
       align-items: center;
       gap: 1.6cqw;
+
       font-size: 3.6cqw;
       font-weight: 500;
-      white-space: nowrap
+      white-space: nowrap;
     }
 
     .datepill .d svg {
       width: 4cqw;
       height: 4cqw;
       flex: none;
-      color: var(--gold)
+      color: var(--gold);
     }
 
     .datepill .t {
       font-size: 3.6cqw;
       font-weight: 600;
       letter-spacing: .14em;
-      color: var(--gold)
-    }
-
-    .datepill:active {
-      transform: scale(.98)
+      color: var(--gold);
     }
 
     .scroll-card .calhint {
       margin: 1cqw 0 0;
       font-style: italic;
-      font-weight: 500;
       font-size: 2.9cqw;
-      color: var(--gold)
+      color: var(--gold);
     }
 
     .scroll-card .venue {
       display: block;
       margin-top: 2.2cqw;
       text-decoration: none;
-      color: var(--ink)
+      color: var(--ink);
     }
 
     .scroll-card .venue b {
@@ -632,7 +588,6 @@
       font-weight: 500;
       font-size: 4.7cqw;
       line-height: 1.2;
-      letter-spacing: .01em
     }
 
     .scroll-card .venue span {
@@ -640,284 +595,126 @@
       font-weight: 500;
       font-size: 4.1cqw;
       line-height: 1.25;
-      color: var(--ink-soft)
+      color: var(--ink-soft);
     }
 
     .scroll-card .venue em {
       display: inline-flex;
       align-items: center;
-      gap: 1cqw;
       margin-top: 1.2cqw;
       font-size: 3cqw;
-      font-style: italic;
       color: var(--gold);
       border-bottom: .2cqw solid var(--gold-soft);
-      padding-bottom: .2cqw
-    }
-
-    .scroll-card:not(.open) .scroll .rod-top {
-      animation: nudge 3.2s ease-in-out 2.6s infinite
-    }
-
-    .scroll-card:not(.open) .scroll .rod-bottom {
-      animation: nudge 3.2s ease-in-out 2.7s infinite reverse
     }
 
     @keyframes nudge {
-
-      0%,
-      100% {
-        transform: translateY(0)
+      0%, 100% {
+        transform: translateY(0);
       }
 
       50% {
-        transform: translateY(-.6cqw)
+        transform: translateY(-.6cqw);
       }
     }
 
-    /* falling rose & lotus petals: full-screen layer, 3 depth layers (far / middle / near) */
+    .scroll-card:not(.open) .rod-top {
+      animation: nudge 3.2s ease-in-out 2.6s infinite;
+    }
+
+    .scroll-card:not(.open) .rod-bottom {
+      animation: nudge 3.2s ease-in-out 2.7s infinite reverse;
+    }
+
+    /* FALLING PETALS */
+
     .petals {
       position: fixed;
       top: 0;
       bottom: 0;
       left: 50%;
+
       width: var(--cw);
       margin-left: calc(var(--cw) / -2);
+
       z-index: 60;
       pointer-events: none;
       overflow: hidden;
-      container-type: inline-size
+      container-type: inline-size;
     }
 
     .petal {
       position: absolute;
       top: 0;
       left: var(--x);
+
       width: var(--s);
       height: calc(var(--s) * var(--r));
+
       opacity: 0;
-      background: var(--img) center/100% 100% no-repeat;
+
+      background:
+        var(--img) center / 100% 100% no-repeat;
+
       will-change: transform, opacity;
-      animation: petal var(--t) linear var(--dl) 1 both
+
+      animation:
+        petal var(--t) linear var(--dl) 1 both;
     }
 
     @keyframes petal {
       0% {
         opacity: 0;
-        transform: translate3d(0, -9vh, 0) rotate(0deg) rotateX(0deg)
+        transform:
+          translate3d(0, -9vh, 0)
+          rotate(0deg);
       }
 
       5% {
-        opacity: var(--op, 1)
+        opacity: var(--op, 1);
       }
 
       28% {
-        transform: translate3d(var(--dx1), 30vh, 0) rotate(var(--r1)) rotateX(70deg)
+        transform:
+          translate3d(var(--dx1), 30vh, 0)
+          rotate(var(--r1))
+          rotateX(70deg);
       }
 
       58% {
-        transform: translate3d(var(--dx2), 64vh, 0) rotate(var(--r2)) rotateX(-50deg)
+        transform:
+          translate3d(var(--dx2), 64vh, 0)
+          rotate(var(--r2))
+          rotateX(-50deg);
       }
 
       90% {
-        opacity: var(--op, 1)
+        opacity: var(--op, 1);
       }
 
       100% {
         opacity: 0;
-        transform: translate3d(var(--dx3), 114vh, 0) rotate(var(--r3)) rotateX(60deg)
+        transform:
+          translate3d(var(--dx3), 114vh, 0)
+          rotate(var(--r3))
+          rotateX(60deg);
       }
     }
 
-    /* ---- add-to-calendar sheet ---- */
-    .sheet {
-      position: fixed;
-      inset: 0;
-      z-index: 55;
-      display: none;
-      align-items: flex-end;
-      justify-content: center;
-      background: rgba(36, 30, 14, .55);
-      opacity: 0;
-      transition: opacity .3s ease;
-      -webkit-backdrop-filter: blur(3px);
-      backdrop-filter: blur(3px)
-    }
+    /* ENGAGEMENT ALBUM */
 
-    .sheet.show {
-      display: flex
-    }
-
-    .sheet.vis {
-      opacity: 1
-    }
-
-    .sheet-body {
-      width: var(--cw);
-      container-type: inline-size;
-      background: var(--paper);
-      border-radius: 5cqw 5cqw 0 0;
-      transform: translateY(100%);
-      transition: transform .45s cubic-bezier(.2, .8, .2, 1);
-      padding-bottom: env(safe-area-inset-bottom);
-      box-shadow: 0 -1cqw 6cqw rgba(60, 40, 10, .3)
-    }
-
-    .sheet.vis .sheet-body {
-      transform: none
-    }
-
-    .sheet-in {
-      position: relative;
-      padding: 7cqw 7cqw 7cqw;
-      text-align: center
-    }
-
-    .sheet-in .grab {
-      width: 11cqw;
-      height: 1.1cqw;
-      border-radius: 1cqw;
-      background: var(--gold-soft);
-      margin: -3cqw auto 4.6cqw;
-      opacity: .8
-    }
-
-    .sheet-in .eb {
-      margin: 0;
-      font-weight: 600;
-      font-size: 3.1cqw;
-      letter-spacing: .26em;
-      text-transform: uppercase;
-      color: var(--gold)
-    }
-
-    .sheet-in h3 {
-      margin: 2.4cqw 0 0;
-      font-family: var(--display);
-      font-weight: 400;
-      font-size: 5.4cqw;
-      line-height: 1.2;
-      color: var(--ink)
-    }
-
-    .sheet-in .rows {
-      margin: 5cqw 0 0;
-      padding: 3.6cqw 3.4cqw;
-      border-top: .25cqw solid rgba(163, 128, 75, .35);
-      border-bottom: .25cqw solid rgba(163, 128, 75, .35);
-      text-align: left
-    }
-
-    .sheet-in .rw {
-      display: flex;
-      gap: 3cqw;
-      align-items: flex-start;
-      font-size: 4.3cqw;
-      font-weight: 500;
-      line-height: 1.3;
-      color: var(--ink)
-    }
-
-    .sheet-in .rw+.rw {
-      margin-top: 3cqw
-    }
-
-    .sheet-in .rw svg {
-      width: 4.8cqw;
-      height: 4.8cqw;
-      flex: none;
-      margin-top: .3cqw;
-      color: var(--gold)
-    }
-
-    .sheet-in .rw small {
-      display: block;
-      font-size: 3.7cqw;
-      color: var(--ink-soft);
-      font-weight: 500
-    }
-
-    .gcal {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 2.4cqw;
-      margin: 5.6cqw 0 0;
-      padding: 3.4cqw 4cqw;
-      border-radius: 99cqw;
-      border: .3cqw solid #b79a70;
-      background: rgba(236, 224, 202, .85);
-      text-decoration: none;
-      font-size: 4.8cqw;
-      font-weight: 600;
-      color: var(--ink);
-      box-shadow: 0 .8cqw 2.2cqw rgba(120, 90, 40, .18)
-    }
-
-    .gcal svg {
-      width: 5cqw;
-      height: 5cqw;
-      color: var(--gold)
-    }
-
-    .gcal:active {
-      filter: brightness(.96)
-    }
-
-    .icsbtn {
-      display: inline-block;
-      margin-top: 3.6cqw;
-      padding: 1.4cqw 2cqw;
-      font-size: 3.5cqw;
-      font-style: italic;
-      font-weight: 500;
-      color: var(--gold);
-      border-bottom: .2cqw solid var(--gold-soft)
-    }
-
-    .sheet .sx {
-      position: absolute;
-      top: 3.4cqw;
-      right: 3.4cqw;
-      width: 8cqw;
-      height: 8cqw;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      color: var(--ink-soft)
-    }
-
-    .sheet .sx svg {
-      width: 4.4cqw;
-      height: 4.4cqw
-    }
-
-    /* ==========================================================================
-   5 · CELEBRATIONS (swipe row)  &  6 · ENGAGEMENT ALBUM (swipe row)
-   ========================================================================== */
     .head {
       position: absolute;
       left: 0;
       right: 0;
-      text-align: center
-    }
-
-    .head .eyebrow {
-      font-size: 3.1cqw;
-      letter-spacing: .3em;
-      text-transform: uppercase;
-      color: var(--gold);
-      font-weight: 600;
-      margin: 0
+      text-align: center;
     }
 
     .head h2 {
       margin: 0;
       font-family: var(--display);
-      font-weight: 400;
       font-size: 6.4cqw;
-      line-height: 1.08;
-      color: var(--ink)
+      font-weight: 400;
+      color: var(--ink);
     }
 
     .swipehint {
@@ -925,351 +722,186 @@
       justify-content: center;
       align-items: center;
       gap: 2cqw;
+
       margin: 2.4cqw 0 0;
+
       font-style: italic;
-      font-weight: 500;
       font-size: 3.2cqw;
-      color: var(--gold)
+      color: var(--gold);
     }
 
     .swipehint svg {
       width: 4.2cqw;
       height: 4.2cqw;
-      animation: nudgex 1.6s ease-in-out infinite
-    }
-
-    @keyframes nudgex {
-
-      0%,
-      100% {
-        transform: translateX(-.6cqw)
-      }
-
-      50% {
-        transform: translateX(.9cqw)
-      }
     }
 
     .row {
       position: absolute;
       left: 0;
       right: 0;
+
       display: flex;
       gap: 4cqw;
+
       overflow-x: auto;
       overflow-y: hidden;
+
       scroll-snap-type: x mandatory;
+
       padding: 0 18cqw;
       scroll-padding: 0 18cqw;
+
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
-      overscroll-behavior-x: contain
     }
 
     .row::-webkit-scrollbar {
-      display: none
+      display: none;
     }
 
-    .row>* {
+    .row > * {
       flex: none;
-      scroll-snap-align: center
-    }
-
-    .celeb .row {
-      top: 36.5cqw;
-      padding: 3cqw 20cqw 4cqw;
-      scroll-padding: 0 20cqw
-    }
-
-    .celeb .item {
-      width: 60cqw
-    }
-
-    .ev {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 9/16;
-      background: var(--paper);
-      overflow: hidden;
-      container-type: inline-size;
-      border-radius: 3.4cqw;
-      border: .25cqw solid rgba(163, 128, 75, .35);
-      box-shadow: 0 1cqw 3cqw rgba(80, 58, 20, .22)
-    }
-
-    .ev .art {
-      position: absolute
-    }
-
-    .ev .col {
-      position: absolute;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center
-    }
-
-    .ev .day {
-      font-family: var(--display);
-      color: var(--gold);
-      font-size: 9.4cqw;
-      line-height: 1;
-      margin: 0
-    }
-
-    .ev .mon {
-      margin: 2.6cqw 0 0;
-      font-weight: 600;
-      font-size: 3.1cqw;
-      letter-spacing: .17em;
-      text-transform: uppercase;
-      color: var(--gold)
-    }
-
-    .ev .tag {
-      margin: 4.2cqw 0 0;
-      font-style: italic;
-      font-weight: 500;
-      font-size: 3.7cqw;
-      line-height: 1.5;
-      color: var(--ink-soft);
-      max-width: 46cqw
-    }
-
-    .ev .title {
-      margin: 4.4cqw 0 0;
-      font-family: var(--display);
-      font-weight: 400;
-      color: var(--ink);
-      font-size: 10.6cqw;
-      line-height: 1.05
-    }
-
-    .ev .when {
-      margin: 4.8cqw 0 0;
-      font-weight: 500;
-      font-size: 3.8cqw;
-      line-height: 1.5;
-      color: var(--ink-soft)
-    }
-
-    .ev .when b {
-      font-weight: 600;
-      color: var(--gold)
-    }
-
-    .ev .dress {
-      margin: 2cqw 0 0;
-      font-weight: 500;
-      font-size: 3.6cqw;
-      line-height: 1.42;
-      color: var(--ink-soft);
-      max-width: 57cqw
-    }
-
-    .ev .dress b {
-      font-weight: 600;
-      color: var(--gold)
-    }
-
-    .ev .where {
-      margin: 3.6cqw 0 0;
-      font-weight: 500;
-      font-size: 3.9cqw;
-      line-height: 1.4;
-      color: var(--ink)
-    }
-
-    .theme {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 1.6cqw;
-      margin-top: 3.4cqw
-    }
-
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 2.4cqw;
-      padding: 1.7cqw 3.6cqw;
-      border-radius: 99cqw;
-      border: .25cqw solid var(--gold-soft);
-      background: rgba(255, 255, 255, .55);
-      font-size: 3.2cqw;
-      font-weight: 600;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--gold)
-    }
-
-    .pill .dots {
-      display: inline-flex;
-      gap: 1.3cqw
-    }
-
-    .pill .dots i {
-      width: 3.6cqw;
-      height: 3.6cqw;
-      border-radius: 50%;
-      border: .25cqw solid rgba(55, 53, 27, .22);
-      box-shadow: inset 0 0 .4cqw rgba(0, 0, 0, .12)
-    }
-
-    .theme small {
-      font-style: italic;
-      font-weight: 500;
-      font-size: 3.4cqw;
-      color: var(--ink-soft)
-    }
-
-    .dotsnav {
-      position: absolute;
-      left: 0;
-      right: 0;
-      display: flex;
-      justify-content: center;
-      gap: 2.2cqw
-    }
-
-    .dotsnav i {
-      width: 2cqw;
-      height: 2cqw;
-      border-radius: 50%;
-      background: var(--gold-soft);
-      opacity: .5;
-      transition: all .3s
-    }
-
-    .dotsnav i.on {
-      opacity: 1;
-      background: var(--gold);
-      transform: scale(1.25)
+      scroll-snap-align: center;
     }
 
     .prewed .row {
       top: 36.5cqw;
       padding: 3cqw 20cqw 4cqw;
       scroll-padding: 0 20cqw;
-      gap: 4cqw
     }
 
     .frame {
       width: 60cqw;
-      aspect-ratio: 2/3;
+      aspect-ratio: 2 / 3;
+
       position: relative;
       border-radius: 2.4cqw;
       overflow: hidden;
+
       border: .3cqw solid rgba(163, 128, 75, .55);
       background: #f3ead2;
-      box-shadow: 0 1cqw 3cqw rgba(80, 58, 20, .22)
+
+      box-shadow:
+        0 1cqw 3cqw rgba(80, 58, 20, .22);
     }
 
     .frame img {
       width: 100%;
       height: 100%;
-      object-fit: cover
+      object-fit: cover;
     }
 
     .frame.empty {
-      cursor: default;
-      background: repeating-linear-gradient(45deg, #f6eed8 0 2.6cqw, #f1e7cc 2.6cqw 5.2cqw)
+      background:
+        repeating-linear-gradient(
+          45deg,
+          #f6eed8 0 2.6cqw,
+          #f1e7cc 2.6cqw 5.2cqw
+        );
     }
 
     .frame .ph {
       position: absolute;
       inset: 2.2cqw;
+
       border: .35cqw dashed var(--gold);
       border-radius: 1.6cqw;
+
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 1.8cqw;
+
       text-align: center;
       color: var(--gold);
-      padding: 3cqw
+      padding: 3cqw;
     }
 
     .frame .ph svg {
       width: 9cqw;
-      height: 9cqw
+      height: 9cqw;
     }
 
     .frame .ph b {
       font-family: var(--display);
       font-weight: 400;
       font-size: 3.8cqw;
-      letter-spacing: .06em;
-      color: var(--ink-soft)
     }
 
     .frame .ph span {
       font-size: 3cqw;
-      font-weight: 500;
       font-style: italic;
-      line-height: 1.3;
-      color: var(--ink-soft)
     }
 
     .frame .ph code {
-      font-family: ui-monospace, Menlo, Consolas, monospace;
       font-size: 2.4cqw;
-      font-style: normal;
-      background: rgba(255, 255, 255, .7);
+      background: rgba(255,255,255,.7);
       padding: .5cqw 1.2cqw;
       border-radius: .8cqw;
-      color: #6b5a3a
     }
 
     .counter {
       position: absolute;
       left: 0;
       right: 0;
+
       text-align: center;
       font-weight: 600;
       letter-spacing: .2em;
       font-size: 3.2cqw;
-      color: var(--gold)
+      color: var(--gold);
     }
 
-    /* ==========================================================================
-   8 · THE VENUES (3 places) - a little "journey" down the card:
-   date tile  |  what / when / where  |  round map button
-   The three stops are spread evenly between the heading and the garden at the bottom.
-   ========================================================================== */
+    .album-credit {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 144cqw;
+
+      text-align: center;
+      font-style: italic;
+      font-size: 3.5cqw;
+      color: var(--ink-soft);
+    }
+
+    .album-credit a {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: .2cqw solid var(--gold-soft);
+    }
+
+    /* VENUES */
+
     .venue-card .vhead {
       position: absolute;
       left: 0;
       right: 0;
       top: 10cqw;
-      text-align: center
+      text-align: center;
     }
 
     .venue-card .vhead .eb {
       margin: 0;
-      font-weight: 600;
       font-size: 3cqw;
       letter-spacing: .26em;
       text-transform: uppercase;
-      color: var(--gold)
+      color: var(--gold);
     }
 
     .venue-card .vhead h2 {
       margin: 1.6cqw 0 0;
       font-family: var(--display);
-      font-weight: 400;
       font-size: 6.8cqw;
-      line-height: 1.1;
-      color: var(--ink)
+      font-weight: 400;
     }
 
     .venue-card .orn {
       display: flex;
-      align-items: center;
       justify-content: center;
+      align-items: center;
       gap: 2.4cqw;
-      margin-top: 3.2cqw
+      margin-top: 3.2cqw;
     }
 
     .venue-card .orn::before,
@@ -1277,18 +909,14 @@
       content: "";
       width: 13cqw;
       height: .25cqw;
-      background: linear-gradient(90deg, transparent, var(--gold-soft))
-    }
-
-    .venue-card .orn::after {
-      transform: scaleX(-1)
+      background: var(--gold-soft);
     }
 
     .venue-card .orn i {
       width: 1.7cqw;
       height: 1.7cqw;
       background: var(--gold);
-      transform: rotate(45deg)
+      transform: rotate(45deg);
     }
 
     .vlist {
@@ -1297,44 +925,27 @@
       right: 7cqw;
       top: 31cqw;
       bottom: 66cqw;
+
       display: flex;
       flex-direction: column;
-      justify-content: space-between
-    }
-
-    .vlist::before {
-      content: "";
-      position: absolute;
-      left: 7.35cqw;
-      top: 9.5cqw;
-      bottom: 9.5cqw;
-      border-left: .4cqw dotted var(--gold-soft);
-      opacity: 0;
-      transition: opacity 1.2s ease .9s
-    }
-
-    .venue-card.in .vlist::before {
-      opacity: 1
+      justify-content: space-between;
     }
 
     .vn {
-      position: relative;
       display: grid;
       grid-template-columns: 15cqw 1fr 11cqw;
       column-gap: 4cqw;
-      align-items: center
+      align-items: center;
     }
 
     .vn .dtile {
-      position: relative;
-      z-index: 1;
       width: 15cqw;
       border-radius: 2.4cqw;
       overflow: hidden;
       text-align: center;
+
       background: #fffaf0;
       border: .3cqw solid #cdb490;
-      box-shadow: 0 .6cqw 1.6cqw rgba(120, 90, 40, .16)
     }
 
     .vn .dtile em {
@@ -1342,11 +953,10 @@
       font-style: normal;
       font-weight: 700;
       font-size: 2.6cqw;
-      line-height: 1.2;
       letter-spacing: .22em;
-      padding: .9cqw 0 .8cqw .22em;
+      padding: .9cqw 0;
       background: var(--gold);
-      color: #fbf5e6
+      color: var(--paper);
     }
 
     .vn .dtile b {
@@ -1354,479 +964,86 @@
       font-family: var(--display);
       font-weight: 400;
       font-size: 7cqw;
-      line-height: 1;
       margin-top: 1.5cqw;
-      color: var(--ink)
     }
 
     .vn .dtile span {
       display: block;
-      font-weight: 600;
       font-size: 2.5cqw;
-      line-height: 1.2;
       letter-spacing: .18em;
-      margin: 1.1cqw 0 1.5cqw .18em;
-      color: var(--gold)
+      margin: 1.1cqw 0 1.5cqw;
+      color: var(--gold);
     }
 
     .vn .tx {
-      min-width: 0
+      min-width: 0;
     }
 
     .vn .tx h3 {
-      margin: 0 auto 0 0;
+      margin: 0;
       font-family: var(--display);
       font-weight: 400;
       font-size: 4.4cqw;
       line-height: 1.15;
-      color: var(--ink)
     }
 
-    .vn .tm {
+    .vn .tm,
+    .vn .pl {
       margin: 1.4cqw 0 0;
-      font-weight: 500;
       font-size: 3.4cqw;
       line-height: 1.3;
-      color: var(--ink-soft)
     }
 
     .vn .tm b {
-      font-weight: 600;
-      color: var(--gold)
-    }
-
-    .vn .pl {
-      margin: 1.4cqw 0 0;
-      font-weight: 600;
-      font-size: 3.4cqw;
-      line-height: 1.28;
-      color: var(--ink)
+      color: var(--gold);
     }
 
     .vn .map {
-      justify-self: end;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 1cqw;
       text-decoration: none;
-      color: var(--ink)
     }
 
     .vn .map i {
       width: 10.5cqw;
       height: 10.5cqw;
+
       border-radius: 50%;
       display: grid;
       place-items: center;
+
       border: .3cqw solid #b79a70;
-      background: rgba(236, 224, 202, .92);
-      box-shadow: 0 .6cqw 1.6cqw rgba(120, 90, 40, .2)
+      background: rgba(236,224,202,.92);
     }
 
     .vn .map svg {
       width: 5cqw;
       height: 5cqw;
-      color: var(--gold)
+      color: var(--gold);
     }
 
     .vn .map span {
       font-size: 2.5cqw;
       font-weight: 700;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--gold)
-    }
-
-    .vn .map:active i {
-      filter: brightness(.95)
-    }
-
-    /* ==========================================================================
-   MUSIC BUTTON
-   ========================================================================== */
-    .music {
-      position: fixed;
-      z-index: 40;
-      top: max(12px, env(safe-area-inset-top));
-      right: calc(50% - var(--cw) / 2 + 12px);
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      color: var(--ink);
-      background: rgba(251, 245, 230, .92);
-      border: 1.5px solid #b79a70;
-      box-shadow: 0 2px 10px rgba(70, 45, 10, .28);
-      -webkit-backdrop-filter: blur(4px);
-      backdrop-filter: blur(4px);
-      transition: transform .2s, opacity .4s
-    }
-
-    .music[hidden] {
-      display: none
-    }
-
-    .music:active {
-      transform: scale(.93)
-    }
-
-    .music svg {
-      width: 21px;
-      height: 21px;
-      display: block
-    }
-
-    .music .eq {
-      display: none;
-      align-items: flex-end;
-      gap: 3px;
-      height: 16px
-    }
-
-    .music .eq i {
-      display: block;
-      width: 3px;
-      border-radius: 2px;
-      background: var(--gold);
-      height: 40%;
-      animation: eq 1s ease-in-out infinite
-    }
-
-    .music .eq i:nth-child(2) {
-      animation-delay: -.35s;
-      animation-duration: .8s
-    }
-
-    .music .eq i:nth-child(3) {
-      animation-delay: -.7s;
-      animation-duration: 1.15s
-    }
-
-    .music .eq i:nth-child(4) {
-      animation-delay: -.15s;
-      animation-duration: .9s
-    }
-
-    @keyframes eq {
-
-      0%,
-      100% {
-        height: 25%
-      }
-
-      50% {
-        height: 100%
-      }
-    }
-
-    .music.on .eq {
-      display: flex
-    }
-
-    .music.on .ico {
-      display: none
-    }
-
-    .music.wait {
-      animation: musicPulse 1.8s ease-in-out infinite
-    }
-
-    @keyframes musicPulse {
-
-      0%,
-      100% {
-        box-shadow: 0 2px 10px rgba(70, 45, 10, .28), 0 0 0 0 rgba(163, 128, 75, .5)
-      }
-
-      50% {
-        box-shadow: 0 2px 10px rgba(70, 45, 10, .28), 0 0 0 9px rgba(163, 128, 75, 0)
-      }
-    }
-
-    .music-tip {
-      position: fixed;
-      z-index: 40;
-      top: max(18px, calc(env(safe-area-inset-top) + 6px));
-      right: calc(50% - var(--cw) / 2 + 66px);
-      padding: 6px 12px;
-      border-radius: 99px;
-      background: rgba(251, 245, 230, .94);
-      border: 1px solid #cdb490;
-      box-shadow: 0 2px 8px rgba(70, 45, 10, .2);
-      font-family: var(--text);
-      font-weight: 600;
-      font-size: 14px;
-      letter-spacing: .02em;
-      color: var(--ink);
-      white-space: nowrap;
-      opacity: 0;
-      transform: translateX(6px);
-      pointer-events: none;
-      transition: opacity .4s, transform .4s
-    }
-
-    .music-tip.show {
-      opacity: 1;
-      transform: none
-    }
-
-    @media (prefers-reduced-motion:reduce) {
-
-      *,
-      *::before,
-      *::after {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-        transition-delay: 0s !important
-      }
-
-      html {
-        scroll-behavior: auto
-      }
-    }
-
-    /* ===== Engagement album credit + final "contact me" card ===== */
-    .album-credit {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 144cqw;
-      margin: 0;
-      text-align: center;
-      font-style: italic;
-      font-weight: 500;
-      font-size: 3.5cqw;
-      color: var(--ink-soft);
-      z-index: 2
-    }
-
-    .album-credit a {
       color: var(--gold);
-      font-style: normal;
-      font-weight: 600;
-      letter-spacing: .04em;
-      text-decoration: none;
-      border-bottom: .2cqw solid var(--gold-soft);
-      padding: .4cqw .2cqw
     }
 
-    .credit .eb {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 40cqw;
-      margin: 0;
-      text-align: center;
-      font-weight: 600;
-      font-size: 3.1cqw;
-      letter-spacing: .26em;
-      text-transform: uppercase;
-      color: var(--gold)
-    }
+    /* FINAL CREDIT CARD */
 
-    .credit h2 {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 47cqw;
-      margin: 0;
-      text-align: center;
-      font-family: var(--display);
-      font-weight: 400;
-      font-size: 7cqw;
-      line-height: 1.15;
-      color: var(--ink)
-    }
-
-    .credit .pitch {
-      position: absolute;
-      left: 9cqw;
-      right: 9cqw;
-      top: 68cqw;
-      margin: 0;
-      text-align: center;
-      font-style: italic;
-      font-weight: 500;
-      font-size: 4cqw;
-      line-height: 1.42;
-      color: var(--ink-soft)
-    }
-
-    .credit .btn {
-      position: absolute;
-      left: 0;
-      right: 0;
-      margin: 0 auto;
-      width: max-content;
-      display: flex;
-      align-items: center;
-      gap: 2.4cqw;
-      white-space: nowrap;
-      padding: 3cqw 6.6cqw;
-      border-radius: 99cqw;
-      border: .3cqw solid #b79a70;
-      background: rgba(236, 224, 202, .85);
-      text-decoration: none;
-      font-size: 4.8cqw;
-      font-weight: 600;
-      color: var(--ink);
-      box-shadow: 0 .8cqw 2.2cqw rgba(120, 90, 40, .18)
-    }
-
-    .credit .btn svg {
-      width: 5cqw;
-      height: 5cqw;
-      color: var(--gold)
-    }
-
-    .credit .btn:active {
-      filter: brightness(.96)
-    }
-
-    .credit .ig {
-      top: 96cqw
-    }
-
-    .credit .ask {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 116cqw;
-      margin: 0;
-      text-align: center;
-      font-weight: 600;
-      font-size: 3.1cqw;
-      letter-spacing: .2em;
-      text-transform: uppercase;
-      color: var(--gold)
-    }
-
-    .credit .call {
-      top: 123cqw
-    }
-
-    .credit .wa {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 138cqw;
-      margin: 0;
-      text-align: center;
-      font-size: 3.7cqw;
-      font-style: italic;
-      font-weight: 500;
-      color: var(--ink-soft)
-    }
-
-    .credit .wa a {
-      color: var(--gold);
-      font-style: normal;
-      font-weight: 600;
-      text-decoration: none;
-      border-bottom: .2cqw solid var(--gold-soft)
-    }
-
-    /* ===== Celebrations: bigger cards + bigger text (added at the very end of <style>) ===== */
-    .celeb .head {
-      top: 19.5cqw !important
-    }
-
-    /* heading a little higher to make room */
-    .celeb .row {
-      top: 33cqw;
-      padding: 3cqw 18cqw 4cqw;
-      scroll-padding: 0 18cqw
-    }
-
-    /* card centred, next card peeks in */
-    .celeb .item {
-      width: 64cqw
-    }
-
-    /* card width: was 60cqw */
-    #celebDots {
-      top: 172.5cqw !important
-    }
-
-    /* dots follow the taller row */
-    .celeb .item:nth-child(1) .col {
-      top: 25cqw !important
-    }
-
-    /* Haldi text block */
-    .celeb .item:nth-child(2) .col {
-      top: 25.5cqw !important
-    }
-
-    /* Sangeet text block */
-    .ev .day {
-      font-size: 10.6cqw
-    }
-
-    .ev .mon {
-      font-size: 3.5cqw
-    }
-
-    .ev .tag {
-      margin-top: 4cqw;
-      font-size: 4.2cqw;
-      max-width: 54cqw !important
-    }
-
-    .ev .title {
-      margin-top: 4.2cqw;
-      font-size: 11.6cqw
-    }
-
-    .ev .when {
-      margin-top: 4.6cqw;
-      font-size: 4.3cqw
-    }
-
-    .ev .dress {
-      font-size: 4.1cqw;
-      max-width: 56cqw
-    }
-
-    .ev .where {
-      font-size: 4.5cqw
-    }
-
-    .theme {
-      margin-top: 3cqw
-    }
-
-    .pill {
-      padding: 1.7cqw 3.8cqw;
-      font-size: 3.5cqw
-    }
-
-    .theme small {
-      font-size: 3.7cqw
-    }
-
-    /* =====================================================
-   FINAL CARD: GIFT REGISTRY + PHOTOGRAPHY
-   Compact layout for the existing 9:16 card
-   ===================================================== */
-
-    /* Gift registry */
     .credit .gift-invite {
       position: absolute;
-      top: 17cqw;
+      top: 14cqw;
       left: 8cqw;
       right: 8cqw;
       z-index: 3;
 
-      margin: 0;
-      padding: 3cqw 3cqw 3.5cqw;
+      padding: 2.5cqw 3cqw 3cqw;
 
       text-align: center;
-      background: rgba(255, 248, 238, 0.88);
-      border: .25cqw solid rgba(164, 119, 73, .4);
+      background: rgba(255,248,238,.88);
+      border: .25cqw solid rgba(164,119,73,.4);
       border-radius: 3cqw;
     }
 
@@ -1834,15 +1051,12 @@
       font-family: var(--display);
       font-size: 4.1cqw;
       font-weight: 400;
-      color: var(--ink);
       margin: 0 0 1.8cqw;
     }
 
     .credit .gift-invite p {
-      font-family: var(--text);
       font-size: 3.4cqw;
       line-height: 1.3;
-      color: var(--ink-soft);
       margin: 0 0 2.5cqw;
     }
 
@@ -1854,340 +1068,873 @@
       min-height: 10cqw;
       padding: 2cqw 4cqw;
 
-      background: rgba(236, 224, 202, .95);
+      background: rgba(236,224,202,.95);
       border: .3cqw solid #b79a70;
       border-radius: 99cqw;
 
-      font-family: var(--text);
       font-size: 4cqw;
       font-weight: 600;
-      color: var(--ink);
       text-decoration: none;
     }
 
-    /* Reposition photography details */
-    /* =====================================================
-   FINAL CARD: COMPACT SPACING FIX
-   ===================================================== */
-
-    /* Gift registry stays at the top */
-    .credit .gift-invite {
-      top: 14cqw;
-      padding: 2.5cqw 3cqw 3cqw;
-    }
-
-    /* Small gap after gift registry */
     .credit .eb {
+      position: absolute;
+      left: 0;
+      right: 0;
       top: 61cqw;
+
+      margin: 0;
+      text-align: center;
+      font-size: 3.1cqw;
+      letter-spacing: .26em;
+      text-transform: uppercase;
+      color: var(--gold);
     }
 
-    /* Photography heading */
     .credit h2 {
+      position: absolute;
+      left: 0;
+      right: 0;
       top: 67cqw;
+
+      margin: 0;
+      text-align: center;
+      font-family: var(--display);
       font-size: 6.2cqw;
+      font-weight: 400;
       line-height: 1.12;
     }
 
-    /* Photographer details */
     .credit .pitch {
+      position: absolute;
+      left: 9cqw;
+      right: 9cqw;
       top: 84cqw;
+
+      margin: 0;
+      text-align: center;
+      font-style: italic;
       font-size: 3.5cqw;
       line-height: 1.3;
     }
 
-    /* Instagram */
+    .credit .btn {
+      position: absolute;
+      left: 0;
+      right: 0;
+
+      width: max-content;
+      margin: 0 auto;
+
+      display: flex;
+      align-items: center;
+      gap: 2.4cqw;
+
+      padding: 3cqw 6.6cqw;
+      border-radius: 99cqw;
+
+      border: .3cqw solid #b79a70;
+      background: rgba(236,224,202,.85);
+
+      text-decoration: none;
+      font-size: 4.8cqw;
+      font-weight: 600;
+
+      box-shadow:
+        0 .8cqw 2.2cqw rgba(120,90,40,.18);
+    }
+
+    .credit .btn svg {
+      width: 5cqw;
+      height: 5cqw;
+      color: var(--gold);
+    }
+
     .credit .ig {
       top: 109cqw;
     }
 
-    /* Phone */
     .credit .call {
       top: 122cqw;
     }
 
-    /* WhatsApp */
     .credit .wa {
+      position: absolute;
+      left: 0;
+      right: 0;
       top: 135cqw;
+
+      margin: 0;
+      text-align: center;
       font-size: 3.2cqw;
+      font-style: italic;
     }
 
-    /* Special thanks */
+    .credit .wa a {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: .2cqw solid var(--gold-soft);
+    }
+
     .credit .thanks {
       position: absolute;
       top: 145cqw;
       left: 0;
       right: 0;
-      width: 100%;
-      margin: 0;
+
       text-align: center;
-      font-family: var(--text);
       font-size: 3cqw;
       font-style: italic;
-      font-weight: 500;
       color: var(--gold);
       z-index: 5;
     }
 
-    /* Keep content above decorative flowers */
     .credit .eb,
     .credit h2,
     .credit .pitch,
     .credit .btn,
-    .credit .wa,
-    .credit .thanks {
+    .credit .wa {
       z-index: 3;
+    }
+
+    /* CALENDAR SHEET */
+
+    .sheet {
+      position: fixed;
+      inset: 0;
+      z-index: 55;
+
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+
+      background: rgba(36,30,14,.55);
+      opacity: 0;
+      transition: opacity .3s ease;
+      backdrop-filter: blur(3px);
+    }
+
+    .sheet.show {
+      display: flex;
+    }
+
+    .sheet.vis {
+      opacity: 1;
+    }
+
+    .sheet-body {
+      width: var(--cw);
+      container-type: inline-size;
+
+      background: var(--paper);
+      border-radius: 5cqw 5cqw 0 0;
+
+      transform: translateY(100%);
+      transition: transform .45s ease;
+
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .sheet.vis .sheet-body {
+      transform: none;
+    }
+
+    .sheet-in {
+      position: relative;
+      padding: 7cqw;
+      text-align: center;
+    }
+
+    .sheet-in .grab {
+      width: 11cqw;
+      height: 1.1cqw;
+      border-radius: 1cqw;
+      background: var(--gold-soft);
+      margin: -3cqw auto 4.6cqw;
+    }
+
+    .sheet-in .eb {
+      font-size: 3.1cqw;
+      letter-spacing: .26em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .sheet-in h3 {
+      font-family: var(--display);
+      font-size: 5.4cqw;
+      font-weight: 400;
+    }
+
+    .sheet-in .rows {
+      margin: 5cqw 0;
+      padding: 3.6cqw;
+      border-top: .25cqw solid var(--gold-soft);
+      border-bottom: .25cqw solid var(--gold-soft);
+      text-align: left;
+    }
+
+    .sheet-in .rw {
+      display: flex;
+      gap: 3cqw;
+      align-items: flex-start;
+      font-size: 4.3cqw;
+      line-height: 1.3;
+    }
+
+    .sheet-in .rw + .rw {
+      margin-top: 3cqw;
+    }
+
+    .sheet-in .rw svg {
+      width: 4.8cqw;
+      height: 4.8cqw;
+      flex: none;
+      color: var(--gold);
+    }
+
+    .sheet-in .rw small {
+      display: block;
+      font-size: 3.7cqw;
+      color: var(--ink-soft);
+    }
+
+    .gcal {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2.4cqw;
+
+      padding: 3.4cqw;
+      border-radius: 99cqw;
+      border: .3cqw solid #b79a70;
+
+      background: rgba(236,224,202,.85);
+      text-decoration: none;
+      font-size: 4.8cqw;
+    }
+
+    .gcal svg {
+      width: 5cqw;
+      height: 5cqw;
+    }
+
+    .icsbtn {
+      margin-top: 3.6cqw;
+      font-size: 3.5cqw;
+      color: var(--gold);
+      border-bottom: .2cqw solid var(--gold-soft);
+    }
+
+    .sheet .sx {
+      position: absolute;
+      top: 3.4cqw;
+      right: 3.4cqw;
+      width: 8cqw;
+      height: 8cqw;
+    }
+
+    .sheet .sx svg {
+      width: 4.4cqw;
+      height: 4.4cqw;
+    }
+
+    /* MUSIC BUTTON */
+
+    .music {
+      position: fixed;
+      z-index: 40;
+      top: 12px;
+      right: calc(50% - var(--cw) / 2 + 12px);
+
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+
+      display: grid;
+      place-items: center;
+
+      background: rgba(251,245,230,.92);
+      border: 1.5px solid #b79a70;
+      box-shadow: 0 2px 10px rgba(70,45,10,.28);
+    }
+
+    .music[hidden] {
+      display: none;
+    }
+
+    .music svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .music .eq {
+      display: none;
+      align-items: flex-end;
+      gap: 3px;
+      height: 16px;
+    }
+
+    .music .eq i {
+      width: 3px;
+      background: var(--gold);
+      height: 40%;
+      animation: eq 1s ease-in-out infinite;
+    }
+
+    .music .eq i:nth-child(2) {
+      animation-delay: -.35s;
+    }
+
+    .music .eq i:nth-child(3) {
+      animation-delay: -.7s;
+    }
+
+    .music .eq i:nth-child(4) {
+      animation-delay: -.15s;
+    }
+
+    .music.on .eq {
+      display: flex;
+    }
+
+    .music.on .ico {
+      display: none;
+    }
+
+    @keyframes eq {
+      0%, 100% {
+        height: 25%;
+      }
+
+      50% {
+        height: 100%;
+      }
+    }
+
+    .music-tip {
+      position: fixed;
+      z-index: 40;
+      top: 20px;
+      right: calc(50% - var(--cw) / 2 + 66px);
+
+      padding: 6px 12px;
+      border-radius: 99px;
+
+      background: rgba(251,245,230,.94);
+      border: 1px solid #cdb490;
+
+      font-size: 14px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .music-tip.show {
+      opacity: 1;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+
+      html {
+        scroll-behavior: auto;
+      }
     }
   </style>
 </head>
 
 <body>
 
-  <!-- ======================================================================
-     1 · SHRI GANESH  (with the blessings under Ganesha)
-     ====================================================================== -->
+  <!-- PAGE 1: SHRI GANESH -->
+
   <section class="card ganesh" id="s1" aria-label="Shri Ganesh">
-    <img class="bg" src="images/ganesh.webp"
-      alt="Lord Ganesha seated on a pink lotus, with bells, marigold garlands and peacocks" fetchpriority="high">
-    <img class="gan" src="images/ganesh.webp" alt="" aria-hidden="true">
-    <div class="om" lang="sa">ఓం శ్రీ గణేశాయ నమః</div>
-    <div class="shloka" lang="sa" id="shloka"
-      aria-label="Vakratunda mahakaya, suryakoti samaprabha. Nirvighnam kuru me deva sarvakaryeshu sarvada.">
-      <span class="ln"><span class="w" style="--i:0">వక్రతుండ</span> <span class="w" style="--i:1">మహాకాయ</span> <span
-          class="w" style="--i:2">సూర్యకోటి</span> <span class="w" style="--i:3">సమప్రభ।</span></span>
-      <span class="ln"><span class="w" style="--i:4">నిర్విఘ్నం</span> <span class="w" style="--i:5">కురు</span> <span
-          class="w" style="--i:6">మే</span> <span class="w" style="--i:7">దేవ</span> <span class="w"
-          style="--i:8">సర్వకార్యేషు</span> <span class="w" style="--i:9">సర్వదా॥</span></span>
+
+    <img class="bg"
+      src="images/ganesh.webp"
+      alt="Lord Ganesha seated on a pink lotus"
+      fetchpriority="high">
+
+    <img class="gan"
+      src="images/ganesh.webp"
+      alt=""
+      aria-hidden="true">
+
+    <div class="om" lang="te">
+      ఓం శ్రీ గణేశాయ నమః
     </div>
-    <!-- blessings now sit under Ganesha -->
+
+    <div class="shloka" lang="te" id="shloka">
+
+      <span class="ln">
+        <span class="w" style="--i:0">వక్రతుండ</span>
+        <span class="w" style="--i:1">మహాకాయ</span>
+        <span class="w" style="--i:2">సూర్యకోటి</span>
+        <span class="w" style="--i:3">సమప్రభ।</span>
+      </span>
+
+      <span class="ln">
+        <span class="w" style="--i:4">నిర్విఘ్నం</span>
+        <span class="w" style="--i:5">కురు</span>
+        <span class="w" style="--i:6">మే</span>
+        <span class="w" style="--i:7">దేవ</span>
+        <span class="w" style="--i:8">సర్వకార్యేషు</span>
+        <span class="w" style="--i:9">సర్వదా॥</span>
+      </span>
+
+    </div>
+
     <div class="blessing">
-      <p class="bl-lbl a a-rise" style="--d:3s">With the blessings of</p>
-      <span class="bl-nm a a-rise" style="--d:3.3s; font-family: unset !important;"
-        ;data-fit="0.68">SATYANARAYANA</span>
-      <p class="bl-and a a-fade" style="--d:3.6s">AND</p>
-      <span class="bl-nm a a-rise" style="--d:3.8s; font-family: unset !important;" data-fit="0.68">Late
-        VENKATALAXMI</span>
+
+      <p class="bl-lbl a a-rise" style="--d:3s">
+        With the blessings of
+      </p>
+
+      <span class="bl-nm a a-rise"
+        style="--d:3.3s"
+        data-fit="0.68">
+        SATYANARAYANA
+      </span>
+
+      <p class="bl-and a a-fade" style="--d:3.6s">
+        AND
+      </p>
+
+      <span class="bl-nm a a-rise"
+        style="--d:3.8s"
+        data-fit="0.68">
+        Late VENKATALAXMI
+      </span>
+
     </div>
+
   </section>
 
-  <!-- ======================================================================
-     2 · THE SCROLL (unrolls by itself when you reach it)
-     ====================================================================== -->
-  <section class="card scroll-card" id="s2" aria-label="Wedding invitation scroll">
-    <img class="art tl a a-grow" style="left:0;top:0;width:40cqw;--d:.1s" src="images/floral-top-left.webp" alt=""
-      loading="lazy" decoding="async">
-    <img class="art br a a-growr" style="right:0;bottom:0;width:42cqw;--d:.25s" src="images/peony-bottom-right.webp"
-      alt="" loading="lazy" decoding="async">
+  <!-- PAGE 2: WEDDING INVITATION -->
 
-    <div class="scroll a a-fade" id="scroll" role="button" tabindex="0" aria-expanded="false"
-      aria-label="Tap to open the invitation scroll" style="--d:.3s">
-      <img class="rod rod-top" src="images/scroll-rod-top.webp" alt="" decoding="async">
+  <section class="card scroll-card"
+    id="s2"
+    aria-label="Wedding invitation scroll">
+
+    <img class="art a a-grow"
+      style="left:0;top:0;width:40cqw;--d:.1s"
+      src="images/floral-top-left.webp"
+      alt="">
+
+    <img class="art a a-growr"
+      style="right:0;bottom:0;width:42cqw;--d:.25s"
+      src="images/peony-bottom-right.webp"
+      alt="">
+
+    <div class="scroll a a-fade"
+      id="scroll"
+      role="button"
+      tabindex="0"
+      aria-expanded="false"
+      aria-label="Tap to open the invitation scroll"
+      style="--d:.3s">
+
+      <img class="rod rod-top"
+        src="images/scroll-rod-top.webp"
+        alt="">
+
       <div class="paper" id="paper">
-        <div class="mono" id="coupleInitials">N A</div>
+
+        <!-- DYNAMIC DECORATIVE MONOGRAM -->
+
+        <div class="wedding-monogram"
+          id="coupleInitials"
+          aria-label="Nithish and Akhila monogram">
+
+          <span class="monogram-first">N</span>
+          <span class="monogram-second">A</span>
+
+          <span class="monogram-leaf"
+            aria-hidden="true">❧</span>
+
+        </div>
+
         <div class="reveal" id="reveal">
-          <p class="lbl" style="--k:0">Wedding Invitation</p>
-          <h2 class="nm" style="--k:1" data-fit="0.9">Nithish Charan</h2>
-          <p class="and" style="--k:2">AND</p>
-          <h2 class="nm" style="--k:3" data-fit="0.9">Akhila</h2>
-          <button type="button" class="datepill" id="datepill" style="--k:4"
-            aria-label="Add the wedding date to your calendar">
-            <span class="d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3.5" y="5" width="17" height="15" rx="2.5" />
-                <path d="M8 3v4M16 3v4M3.5 10h17M12 13v4M10 15h4" />
-              </svg>24th December 2026, Thursday</span>
-            <span class="t">3:33 AM</span>
+
+          <p class="lbl" style="--k:0">
+            Wedding Invitation
+          </p>
+
+          <h2 class="nm"
+            style="--k:1"
+            data-fit="0.9">
+            Nithish Charan
+          </h2>
+
+          <p class="and" style="--k:2">
+            AND
+          </p>
+
+          <h2 class="nm"
+            style="--k:3"
+            data-fit="0.9">
+            Akhila
+          </h2>
+
+          <button type="button"
+            class="datepill"
+            id="datepill"
+            style="--k:4"
+            aria-label="Add wedding date to calendar">
+
+            <span class="d">
+
+              <svg viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+
+                <rect x="3.5" y="5"
+                  width="17"
+                  height="15"
+                  rx="2.5"/>
+
+                <path d="M8 3v4M16 3v4M3.5 10h17M12 13v4M10 15h4"/>
+
+              </svg>
+
+              <span class="date-text">
+                24th December 2026, Thursday
+              </span>
+
+            </span>
+
+            <span class="t">
+              3:33 AM
+            </span>
+
           </button>
-          <p class="calhint" style="--k:5">Tap the date to add it to your calendar</p>
-          <a class="venue" style="--k:6" href="https://maps.app.goo.gl/Lvm4ZAsymDcGCxqa9?g_st=ac" target="_blank"
+
+          <p class="calhint" style="--k:5">
+            Tap the date to add it to your calendar
+          </p>
+
+          <a class="venue"
+            style="--k:6"
+            href="https://maps.app.goo.gl/Lvm4ZAsymDcGCxqa9?g_st=ac"
+            target="_blank"
             rel="noopener noreferrer">
-            <b>KSL Convention</b><span>Ujwala Park Road, Karimnagar</span>
-            <em>Open in Google Maps ↗</em>
+
+            <b>KSL Convention</b>
+
+            <span>
+              Ujwala Park Road, Karimnagar
+            </span>
+
+            <em>
+              Open in Google Maps ↗
+            </em>
+
           </a>
+
         </div>
+
       </div>
-      <img class="rod rod-bottom" src="images/scroll-rod-bottom.webp" alt="" decoding="async">
+
+      <img class="rod rod-bottom"
+        src="images/scroll-rod-bottom.webp"
+        alt="">
+
     </div>
+
   </section>
 
-  <!-- ======================================================================
-     5 · THE CELEBRATIONS (swipe left / right · cards are fixed, no tap)
-     ====================================================================== -->
-  <!-- <section class="card celeb" id="s5" aria-label="The celebrations"> -->
-    <!-- <img class="art tr a a-growr" style="right:0;top:0;width:40cqw;--d:.1s" src="images/floral-top-right.webp" alt=""
-      loading="lazy" decoding="async"> -->
-    <!-- <div class="head a a-rise" style="top:21.5cqw;--d:.3s">
-      <h2>The celebrations</h2>
-      <p class="swipehint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M5 12h14M13 6l6 6-6 6" />
-        </svg>Swipe</p>
-    </div> -->
+  <!-- PAGE 3: ENGAGEMENT ALBUM -->
 
-    <!-- <div class="row a a-rise" id="celebRow" style="--d:.6s"> -->
-      <!-- HALDI -->
-      <!-- <div class="item">
-        <article class="ev" aria-label="Haldi, 20th December 2026">
-          <img class="art" style="left:57.02cqw;top:0;width:42.98cqw" src="images/haldi-roses.webp" alt=""
-            loading="lazy" decoding="async">
-          <img class="art" style="left:41.23cqw;bottom:0;width:58.77cqw" src="images/haldi-umbrella.webp" alt=""
-            loading="lazy" decoding="async">
-          <div class="col" style="left:2cqw;width:56cqw;top:30cqw">
-            <p class="day">20TH</p>
-            <p class="mon">Dec 2026, Sunday</p>
-            <p class="tag" style="max-width:52cqw">Join us for a bright & joyful haldi morning filled with turmeric,
-              tradition & smiles</p>
-            <h3 class="title" data-fit="0.95" style="margin-bottom:0">HALDI</h3>
-            <p class="when"><b>Morning</b> · 11:00 am onwards</p>
-            <p class="dress"><b>Dress code</b> · Male: Pista Green &amp; Female: Peach</p>
-            <p class="where">at Anha FarmStay,<br>Bonthukuntapalli</p>
-          </div>
-        </article>
-        <div class="theme">
-          <span class="pill">Colour theme <span class="dots" aria-hidden="true"><i style="background:#b9dcae"></i><i
-                style="background:#f7c4a2"></i></span></span>
-          <small>Male: Pista Green · Female: Peach</small>
-        </div>
-      </div> -->
-      <!-- SANGEET -->
-      <!-- <div class="item">
-        <article class="ev" aria-label="Sangeet, 20th December 2026">
-          <img class="art" style="left:0;top:0;width:47.37cqw" src="images/sangeet-art.webp" alt="" loading="lazy"
-            decoding="async">
-          <div class="col" style="left:36.4cqw;width:57cqw;top:30.5cqw">
-            <p class="day">20TH</p>
-            <p class="mon">Dec 2026, Sunday</p>
-            <p class="tag">A night of song, dance, laughter and unforgettable memories</p>
-            <h3 class="title" data-fit="0.95" style="margin-bottom:0">SANGEET</h3>
-            <p class="when"><b>Evening</b> · 7:00 pm onwards</p>
-            <p class="dress"><b>Party wear</b> Black | Sliver</p>
-            <p class="where">at Anha FarmStay,<br>Bonthukuntapalli</p>
-          </div>
-        </article>
-        <div class="theme">
-          <span class="pill">Colour theme <span class="dots" aria-hidden="true"><i style="background:#1e1f1f"></i><i
-                style="background:#c8ccd4"></i></span></span>
-          <small>Black · Silver</small>
-        </div>
-      </div> -->
-    <!-- </div> -->
-    <!-- <div class="dotsnav" id="celebDots" style="top:169cqw"><i class="on"></i><i></i></div> -->
-  <!-- </section> -->
+  <section class="card prewed"
+    id="s6"
+    aria-label="Engagement album">
 
-  <!-- ======================================================================
-     6 · ENGAGEMENT ALBUM (swipe left / right · photos are fixed, no tap)
-     Photos go in  images/prewedding/1.jpg, 2.jpg …  (see README inside)
-     ====================================================================== -->
-  <section class="card prewed" id="s6" aria-label="Engagement album">
-    <img class="art tl a a-grow" style="left:0;top:0;width:38.5cqw;--d:.1s" src="images/floral-top-left.webp" alt=""
-      loading="lazy" decoding="async">
-    <img class="art a a-lotus" style="left:6.87cqw;bottom:.26cqw;width:61.4cqw;--d:.5s" src="images/lotus-left.webp"
-      alt="" loading="lazy" decoding="async">
-    <img class="art a a-lotus" style="left:71.3cqw;bottom:.26cqw;width:22.3cqw;--d:.9s" src="images/lotus-right.webp"
-      alt="" loading="lazy" decoding="async">
-    <div class="head a a-rise" style="top:21.5cqw;--d:.3s">
-      <!-- <h2>Pre-wedding shoot</h2> -->
+    <img class="art a a-grow"
+      style="left:0;top:0;width:38.5cqw;--d:.1s"
+      src="images/floral-top-left.webp"
+      alt="">
+
+    <img class="art a a-lotus"
+      style="left:6.87cqw;bottom:.26cqw;width:61.4cqw;--d:.5s"
+      src="images/lotus-left.webp"
+      alt="">
+
+    <img class="art a a-lotus"
+      style="left:71.3cqw;bottom:.26cqw;width:22.3cqw;--d:.9s"
+      src="images/lotus-right.webp"
+      alt="">
+
+    <div class="head a a-rise"
+      style="top:21.5cqw;--d:.3s">
+
       <h2>Engagement album</h2>
-      <p class="swipehint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M5 12h14M13 6l6 6-6 6" />
-        </svg>Swipe</p>
+
+      <p class="swipehint">
+
+        <svg viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+
+        </svg>
+
+        Swipe
+
+      </p>
+
     </div>
-    <div class="row a a-rise" id="photoRow" style="--d:.6s"></div>
-    <div class="counter" id="photoCount" style="top:137.5cqw"></div>
-    <p class="album-credit a a-fade" style="--d:1.2s">Captured by <a
-        href="https://www.instagram.com/__samography?gwpx=bXltcGlvd244bzg3" target="_blank"
-        rel="noopener noreferrer">__samography</a></p>
+
+    <div class="row a a-rise"
+      id="photoRow"
+      style="--d:.6s">
+    </div>
+
+    <div class="counter"
+      id="photoCount"
+      style="top:137.5cqw">
+    </div>
+
+    <p class="album-credit a a-fade"
+      style="--d:1.2s">
+
+      Captured by
+
+      <a href="https://www.instagram.com/__samography?gwpx=bXltcGlvd244bzg3"
+        target="_blank"
+        rel="noopener noreferrer">
+        __samography
+      </a>
+
+    </p>
+
   </section>
 
-  <!-- ======================================================================
-     8 · THE VENUES  (3 places, between the vine at the top and the garden at the bottom)
-     ====================================================================== -->
-  <section class="card venue-card" id="s8" aria-label="The venues">
-    <img class="art tr a a-growr" style="right:0;top:0;width:14cqw;--d:.1s" src="images/vine-top-right.webp" alt=""
-      loading="lazy" decoding="async">
-    <img class="art a a-rise" style="left:0;bottom:0;width:100%;--d:.3s" src="images/brass-garden-bottom.webp" alt=""
-      loading="lazy" decoding="async">
-    <div class="vhead a a-rise" style="--d:.4s; margin-top: -15px">
-      <p class="eb">Where to join us</p>
+  <!-- PAGE 4: VENUES -->
+
+  <section class="card venue-card"
+    id="s8"
+    aria-label="The venues">
+
+    <img class="art a a-growr"
+      style="right:0;top:0;width:14cqw;--d:.1s"
+      src="images/vine-top-right.webp"
+      alt="">
+
+    <img class="art a a-rise"
+      style="left:0;bottom:0;width:100%;--d:.3s"
+      src="images/brass-garden-bottom.webp"
+      alt="">
+
+    <div class="vhead a a-rise"
+      style="--d:.4s;margin-top:-15px">
+
+      <p class="eb">
+        Where to join us
+      </p>
+
       <h2>The venues</h2>
-      <div class="orn" aria-hidden="true"><i></i></div>
+
+      <div class="orn" aria-hidden="true">
+        <i></i>
+      </div>
+
     </div>
 
     <div class="vlist">
-      <!-- 1 · 20th December: Haldi + Sangeet (same place) -->
+
+      <!-- HALDI AND SANGEET -->
+
       <div class="vn a a-rise" style="--d:.7s">
-        <div class="dtile"><em>DEC</em><b>20</b><span>SUN</span></div>
-        <div class="tx">
-          <h3 data-fit="0.98">HALDI &amp; SANGEET</h3>
-          <p class="tm"><b>Haldi</b> · 11:00 am onwards<br><b>Sangeet</b> · 7:00 pm onwards</p>
-          <p class="pl">Anha FarmStay, Bonthukuntapalli</p>
+
+        <div class="dtile">
+          <em>DEC</em>
+          <b>20</b>
+          <span>SUN</span>
         </div>
-        <a class="map" href="https://maps.app.goo.gl/9Uj4NdNS1DxH2fhu6" target="_blank" rel="noopener noreferrer"
-          aria-label="Open Anha FarmStay in Google Maps" title="Open in Google Maps"><i><svg viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
-              aria-hidden="true">
-              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z" />
-              <circle cx="12" cy="10" r="2.4" />
-            </svg></i><span>Map</span></a>
+
+        <div class="tx">
+
+          <h3 data-fit="0.98">
+            HALDI &amp; SANGEET
+          </h3>
+
+          <p class="tm">
+            <b>Haldi</b> · 11:00 am onwards
+            <br>
+            <b>Sangeet</b> · 7:00 pm onwards
+          </p>
+
+          <p class="pl">
+            Anha FarmStay, Bonthukuntapalli
+          </p>
+
+        </div>
+
+        <a class="map"
+          href="https://maps.app.goo.gl/9Uj4NdNS1DxH2fhu6"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open Anha FarmStay in Google Maps">
+
+          <i>
+            <svg viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6">
+
+              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z"/>
+              <circle cx="12" cy="10" r="2.4"/>
+
+            </svg>
+          </i>
+
+          <span>Map</span>
+
+        </a>
+
       </div>
 
-      <!-- 2 · 24th December: Wedding -->
+      <!-- WEDDING -->
+
       <div class="vn a a-rise" style="--d:1.05s">
-        <div class="dtile"><em>DEC</em><b>24</b><span>THU</span></div>
-        <div class="tx">
-          <h3 data-fit="0.98">WEDDING</h3>
-          <p class="tm"><b>3:33 AM</b></p>
-          <p class="pl">KSL Convention,<br>Ujwala Park Road, Karimnagar</p>
+
+        <div class="dtile">
+          <em>DEC</em>
+          <b>24</b>
+          <span>THU</span>
         </div>
-        <a class="map" href="https://maps.app.goo.gl/Lvm4ZAsymDcGCxqa9?g_st=ac" target="_blank"
-          rel="noopener noreferrer" aria-label="Open KSL Convention in Google Maps" title="Open in Google Maps"><i><svg
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-              stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z" />
-              <circle cx="12" cy="10" r="2.4" />
-            </svg></i><span>Map</span></a>
+
+        <div class="tx">
+
+          <h3 data-fit="0.98">
+            WEDDING
+          </h3>
+
+          <p class="tm">
+            <b>3:33 AM</b>
+          </p>
+
+          <p class="pl">
+            KSL Convention,
+            <br>
+            Ujwala Park Road, Karimnagar
+          </p>
+
+        </div>
+
+        <a class="map"
+          href="https://maps.app.goo.gl/Lvm4ZAsymDcGCxqa9?g_st=ac"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open KSL Convention in Google Maps">
+
+          <i>
+            <svg viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6">
+
+              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z"/>
+              <circle cx="12" cy="10" r="2.4"/>
+
+            </svg>
+          </i>
+
+          <span>Map</span>
+
+        </a>
+
       </div>
 
-      <!-- 3 · 25th December: Reception -->
+      <!-- RECEPTION -->
+
       <div class="vn a a-rise" style="--d:1.4s">
-        <div class="dtile"><em>DEC</em><b>25</b><span>FRI</span></div>
-        <div class="tx">
-          <h3 data-fit="0.98">RECEPTION</h3>
-          <p class="tm"><b>7:00 PM</b></p>
-          <p class="pl">V.V.R Gardens, Jagtial Road,<br> Kothapalli, Karimnagar</p>
+
+        <div class="dtile">
+          <em>DEC</em>
+          <b>25</b>
+          <span>FRI</span>
         </div>
-        <a class="map" href="https://maps.app.goo.gl/dDEFR3wp4dDiLMht5" target="_blank" rel="noopener noreferrer"
-          aria-label="Open the VVR Gardens venue in Google Maps" title="Open in Google Maps"><i><svg viewBox="0 0 24 24"
-              fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
-              aria-hidden="true">
-              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z" />
-              <circle cx="12" cy="10" r="2.4" />
-            </svg></i><span>Map</span></a>
+
+        <div class="tx">
+
+          <h3 data-fit="0.98">
+            RECEPTION
+          </h3>
+
+          <p class="tm">
+            <b>7:00 PM</b>
+          </p>
+
+          <p class="pl">
+            V.V.R Gardens, Jagtial Road,
+            <br>
+            Kothapalli, Karimnagar
+          </p>
+
+        </div>
+
+        <a class="map"
+          href="https://maps.app.goo.gl/dDEFR3wp4dDiLMht5"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open VVR Gardens in Google Maps">
+
+          <i>
+            <svg viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6">
+
+              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z"/>
+              <circle cx="12" cy="10" r="2.4"/>
+
+            </svg>
+          </i>
+
+          <span>Map</span>
+
+        </a>
+
       </div>
+
     </div>
+
   </section>
 
-  <!-- ======================================================================
- PHOTOGRAPHER CREDIT + GIFT REGISTRY
- ====================================================================== -->
+  <!-- PAGE 5: GIFT REGISTRY AND PHOTOGRAPHY -->
 
-  <section class="card credit" id="credit" aria-label="Gift registry, photography and invitations">
+  <section class="card credit"
+    id="credit"
+    aria-label="Gift registry and photography">
 
-    <!-- Decorative artwork -->
+    <img class="art a a-growr"
+      style="right:0;top:0;width:40cqw;--d:.1s"
+      src="images/floral-top-right.webp"
+      alt="">
 
-    <img class="art tr a a-growr" style="right:0;top:0;width:40cqw;--d:.1s" src="images/floral-top-right.webp" alt=""
-      loading="lazy" decoding="async">
+    <img class="art a a-lotus"
+      style="left:6.87cqw;bottom:.26cqw;width:61.4cqw;--d:.5s"
+      src="images/lotus-left.webp"
+      alt="">
 
-    <img class="art a a-lotus" style="left:6.87cqw;bottom:.26cqw;width:61.4cqw;--d:.5s" src="images/lotus-left.webp"
-      alt="" loading="lazy" decoding="async">
-
-    <img class="art a a-lotus" style="left:71.3cqw;bottom:.26cqw;width:22.3cqw;--d:.9s" src="images/lotus-right.webp"
-      alt="" loading="lazy" decoding="async">
-
-
-    <!-- =====================================
-      WEDDING GIFT REGISTRY
-      ===================================== -->
+    <img class="art a a-lotus"
+      style="left:71.3cqw;bottom:.26cqw;width:22.3cqw;--d:.9s"
+      src="images/lotus-right.webp"
+      alt="">
 
     <div class="gift-invite a a-rise" style="--d:.3s">
 
@@ -2203,18 +1950,14 @@
 
       <a class="gift-link"
         href="https://script.google.com/macros/s/AKfycbxVMPFn59RM--_Vbc-54p3pb6sgE38aMuYoNxb_SASc-Z1PsT4jz1yx_3z-8xcWwKvQ/exec"
-        target="_blank" rel="noopener noreferrer" aria-label="Open our wedding gift registry">
+        target="_blank"
+        rel="noopener noreferrer">
 
         🎁 Explore Gift Registry ↗
 
       </a>
 
     </div>
-
-
-    <!-- =====================================
-      PHOTOGRAPHY CREDIT
-      ===================================== -->
 
     <p class="eb a a-rise" style="--d:.5s">
       The eye behind the frames
@@ -2238,20 +1981,21 @@
 
     </p>
 
+    <a class="btn ig a a-rise"
+      style="--d:1.1s"
+      href="https://www.instagram.com/__samography?gwpx=bXltcGlvd244bzg3"
+      target="_blank"
+      rel="noopener noreferrer">
 
-    <!-- Instagram -->
+      <svg viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6">
 
-    <a class="btn ig a a-rise" style="--d:1.1s" href="https://www.instagram.com/__samography?gwpx=bXltcGlvd244bzg3"
-      target="_blank" rel="noopener noreferrer">
+        <rect x="3.5" y="3.5"
+          width="17" height="17" rx="5"/>
 
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-        stroke-linejoin="round" aria-hidden="true">
-
-        <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
-
-        <circle cx="12" cy="12" r="4" />
-
-        <circle cx="17.2" cy="6.8" r=".6" fill="currentColor" />
+        <circle cx="12" cy="12" r="4"/>
 
       </svg>
 
@@ -2259,15 +2003,16 @@
 
     </a>
 
+    <a class="btn call a a-rise"
+      style="--d:1.3s"
+      href="tel:+918125356545">
 
-    <!-- Phone -->
+      <svg viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6">
 
-    <a class="btn call a a-rise" style="--d:1.3s" href="tel:+918125356545">
-
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-        stroke-linejoin="round" aria-hidden="true">
-
-        <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
+        <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>
 
       </svg>
 
@@ -2275,15 +2020,13 @@
 
     </a>
 
-
-    <!-- WhatsApp -->
-
     <p class="wa a a-fade" style="--d:1.5s">
 
       or
 
       <a href="https://wa.me/918125356545?text=Hi%2C%20I%20saw%20Nithish%20%26%20Akhila%27s%20invitation%20and%20would%20love%20one%20like%20it"
-        target="_blank" rel="noopener noreferrer">
+        target="_blank"
+        rel="noopener noreferrer">
 
         message me on WhatsApp
 
@@ -2291,341 +2034,784 @@
 
     </p>
 
-
-    <!-- Special thanks -->
-
     <p class="thanks a a-fade" style="--d:1.7s">
       Special Thanks to Nithish &amp; Akhila
     </p>
 
   </section>
 
-  <!-- falling petals (full-screen layer) -->
-  <div class="petals" id="petals" aria-hidden="true"></div>
+  <!-- FALLING PETALS -->
 
-  <!-- add-to-calendar sheet -->
-  <div class="sheet" id="calSheet" role="dialog" aria-modal="true" aria-label="Add the wedding to your calendar">
-    <div class="sheet-body">
-      <div class="sheet-in">
-        <button class="sx" id="calClose" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <path d="M5 5l14 14M19 5L5 19" />
-          </svg></button>
-        <div class="grab"></div>
-        <p class="eb">Save the date</p>
-        <h3>Wedding of Nithish &amp; Akhila</h3>
-        <div class="rows">
-          <div class="rw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3.5" y="5" width="17" height="15" rx="2.5" />
-              <path d="M8 3v4M16 3v4M3.5 10h17" />
-            </svg><span>Thursday, 24th December 2026<small>3:33 AM onwards</small></span></div>
-          <div class="rw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z" />
-              <circle cx="12" cy="10" r="2.4" />
-            </svg><span>KSL Convention<small>Ujwala Park Road, Karimnagar</small></span></div>
-        </div>
-        <a class="gcal" id="gcal" href="#" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-            stroke-linejoin="round" aria-hidden="true">
-            <rect x="3.5" y="5" width="17" height="15" rx="2.5" />
-            <path d="M8 3v4M16 3v4M3.5 10h17M12 13v4M10 15h4" />
-          </svg>
-          Add to Google Calendar
-        </a>
-        <button class="icsbtn" id="icsBtn" type="button">Apple / Outlook calendar (.ics)</button>
-      </div>
-    </div>
+  <div class="petals"
+    id="petals"
+    aria-hidden="true">
   </div>
 
-  <!-- background music: put your song in the "music" folder as music.mp3 -->
+  <!-- CALENDAR POPUP -->
+
+  <div class="sheet"
+    id="calSheet"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Add wedding to calendar">
+
+    <div class="sheet-body">
+
+      <div class="sheet-in">
+
+        <button class="sx"
+          id="calClose"
+          type="button"
+          aria-label="Close">
+
+          <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2">
+
+            <path d="M5 5l14 14M19 5L5 19"/>
+
+          </svg>
+
+        </button>
+
+        <div class="grab"></div>
+
+        <p class="eb">Save the date</p>
+
+        <h3>
+          Wedding of Nithish &amp; Akhila
+        </h3>
+
+        <div class="rows">
+
+          <div class="rw">
+
+            <svg viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5">
+
+              <rect x="3.5" y="5"
+                width="17" height="15" rx="2.5"/>
+
+              <path d="M8 3v4M16 3v4M3.5 10h17"/>
+
+            </svg>
+
+            <span>
+              Thursday, 24th December 2026
+              <small>3:33 AM onwards</small>
+            </span>
+
+          </div>
+
+          <div class="rw">
+
+            <svg viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5">
+
+              <path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0113 0c0 4.9-6.5 11-6.5 11z"/>
+
+              <circle cx="12" cy="10" r="2.4"/>
+
+            </svg>
+
+            <span>
+              KSL Convention
+              <small>Ujwala Park Road, Karimnagar</small>
+            </span>
+
+          </div>
+
+        </div>
+
+        <a class="gcal"
+          id="gcal"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          <svg viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6">
+
+            <rect x="3.5" y="5"
+              width="17" height="15" rx="2.5"/>
+
+            <path d="M8 3v4M16 3v4M3.5 10h17M12 13v4M10 15h4"/>
+
+          </svg>
+
+          Add to Google Calendar
+
+        </a>
+
+        <button class="icsbtn"
+          id="icsBtn"
+          type="button">
+
+          Apple / Outlook calendar (.ics)
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- BACKGROUND MUSIC -->
+
   <audio id="bgm" loop preload="auto" playsinline>
+
     <source src="music/music.mp3" type="audio/mpeg">
     <source src="music/music.m4a" type="audio/mp4">
     <source src="music/music.ogg" type="audio/ogg">
     <source src="music/music.wav" type="audio/wav">
+
   </audio>
-  <button class="music" id="music" type="button" hidden aria-label="Turn music on" aria-pressed="false">
-    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-      stroke-linejoin="round" aria-hidden="true">
-      <path d="M9 18V6l10-2v12" />
-      <circle cx="6.5" cy="18" r="2.5" />
-      <circle cx="16.5" cy="16" r="2.5" />
-      <path d="M3 3l18 18" stroke-width="1.8" />
+
+  <button class="music"
+    id="music"
+    type="button"
+    hidden
+    aria-label="Toggle music"
+    aria-pressed="false">
+
+    <svg class="ico"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.6">
+
+      <path d="M9 18V6l10-2v12"/>
+      <circle cx="6.5" cy="18" r="2.5"/>
+      <circle cx="16.5" cy="16" r="2.5"/>
+      <path d="M3 3l18 18"/>
+
     </svg>
-    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+
+    <span class="eq" aria-hidden="true">
+      <i></i><i></i><i></i><i></i>
+    </span>
+
   </button>
-  <span class="music-tip" id="musicTip" aria-hidden="true">Tap for music ♪</span>
+
+  <span class="music-tip"
+    id="musicTip"
+    aria-hidden="true">
+
+    Tap for music ♪
+
+  </span>
+
+  <!-- MAIN JAVASCRIPT -->
 
   <script>
-    /* ==========================================================================
-       SETTINGS — change these and nothing else needs touching
-       ========================================================================== */
+
     const CONFIG = {
-      celebAutoSlideMs: 4000,   // "The celebrations" row auto-advances every 4 s (0 = off)
-      photoAutoSlideMs: 3000,   // pre-wedding row auto-advances every 3 s (0 = off)
-      idleResumeMs: 6000,   // after a guest touches a row, auto-slide waits this long
-      photoCount: 6,      // number of photo frames  → images/prewedding/1.jpg … 6.jpg
+      photoAutoSlideMs: 3000,
+      idleResumeMs: 6000,
+      photoCount: 6,
       photoFolder: 'images/prewedding/',
       photoExts: ['jpg', 'jpeg', 'png', 'webp'],
-      musicVolume: 0.8,    // 0 to 1
-      musicFadeInMs: 1500,   // soft fade-in when the music starts
+      musicVolume: 0.8,
+
       event: {
         title: 'Wedding of Nithish & Akhila',
         where: 'KSL Convention, Ujwala Park Road, Karimnagar',
         map: 'https://maps.app.goo.gl/Lvm4ZAsymDcGCxqa9?g_st=ac',
-        // 24 Dec 2026, 3:33 AM India time. End time is a 4-hour placeholder.
         startLocal: '20261224T033300',
         endLocal: '20261224T073300',
         tz: 'Asia/Kolkata',
-        // same moments in UTC (used by the .ics file)
         startUTC: '20261223T220300Z',
         endUTC: '20261224T020300Z'
       }
     };
 
-    /* ---------- helpers ---------- */
     const $ = (s, r = document) => r.querySelector(s);
     const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    /* ---------- reveal each card when it scrolls into view ---------- */
-    const io = new IntersectionObserver(es => {
-      es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); } });
-    }, { threshold: .28 });
-    $$('.card').forEach(c => io.observe(c));
+    const reduceMotion =
+      matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    /* ---------- fit long names on one line ---------- */
+    /* CARD REVEAL */
+
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+        }
+      });
+    }, {
+      threshold: .28
+    });
+
+    $$('.card').forEach(card => io.observe(card));
+
+    /* FIT LONG NAMES */
+
     function fitAll() {
       $$('[data-fit]').forEach(el => {
         el.style.fontSize = '';
-        const host = el.parentElement, k = parseFloat(el.dataset.fit) || 0.92;
+
+        const host = el.parentElement;
+        const k = parseFloat(el.dataset.fit) || .92;
         const max = host.clientWidth * k;
-        let fs = parseFloat(getComputedStyle(el).fontSize), n = 0;
-        while (el.offsetWidth > max && fs > 6 && n++ < 160) { fs -= 0.35; el.style.fontSize = fs + 'px'; }
+
+        let fs = parseFloat(getComputedStyle(el).fontSize);
+        let n = 0;
+
+        while (el.offsetWidth > max && fs > 6 && n++ < 160) {
+          fs -= .35;
+          el.style.fontSize = fs + 'px';
+        }
       });
     }
 
-    /* ---------- 2 · SCROLL: unrolls by itself when reached, petals fall, date adds to calendar ---------- */
-    const scrollCard = $('#s2'), scrollEl = $('#scroll'), paper = $('#paper'), reveal = $('#reveal');
+    /* DYNAMIC MONOGRAM */
+
+    function updateCoupleInitials() {
+      const names = document.querySelectorAll('#s2 h2.nm');
+
+      const groom = names[0]?.textContent.trim() || '';
+      const bride = names[1]?.textContent.trim() || '';
+
+      const initials = document.getElementById('coupleInitials');
+
+      if (!initials) return;
+
+      const first = initials.querySelector('.monogram-first');
+      const second = initials.querySelector('.monogram-second');
+
+      if (first) {
+        first.textContent = groom.charAt(0).toUpperCase();
+      }
+
+      if (second) {
+        second.textContent = bride.charAt(0).toUpperCase();
+      }
+
+      initials.setAttribute(
+        'aria-label',
+        `${groom} and ${bride} monogram`
+      );
+    }
+
+    updateCoupleInitials();
+
+    /* SCROLL OPENING */
+
+    const scrollCard = $('#s2');
+    const scrollEl = $('#scroll');
+    const reveal = $('#reveal');
+
     function measureScroll() {
-      const unit = scrollCard.clientWidth / 100;                          // 1cqw in px
-      const need = (reveal.offsetTop + reveal.scrollHeight);            // px
-      scrollCard.style.setProperty('--h-open', (need / unit).toFixed(2) + 'cqw');   // used for the paper height AND to centre the open scroll
+      const unit = scrollCard.clientWidth / 100;
+
+      if (!unit) return;
+
+      const need = reveal.offsetTop + reveal.scrollHeight;
+
+      scrollCard.style.setProperty(
+        '--h-open',
+        (need / unit).toFixed(2) + 'cqw'
+      );
     }
+
+    /* PETALS */
+
     function petalSVG(kind, c1, c2) {
-      const rose = '<path d="M20 2C31 2 40 13 38 27C36 41 27 47 20 47C12 47 3 40 3 27C3 13 10 2 20 2Z"/>';
-      const lotus = '<path d="M20 1C27 11 38 21 36 34C34 44 27 49 20 49C13 49 6 44 4 34C2 21 13 11 20 1Z"/>';
-      const vein = kind === 'lotus' ? '<path d="M20 8V44" stroke="#fff" stroke-opacity=".45" stroke-width="1" fill="none"/>' : '<path d="M20 12C24 22 23 34 20 43" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none"/>';
-      const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 50"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + c1 + '"/><stop offset="1" stop-color="' + c2 + '"/></linearGradient></defs><g fill="url(#g)">' + (kind === 'lotus' ? lotus : rose) + '</g>' + vein + '</svg>';
-      return 'url("data:image/svg+xml;utf8,' + encodeURIComponent(svg) + '")';
+      const rose =
+        '<path d="M20 2C31 2 40 13 38 27C36 41 27 47 20 47C12 47 3 40 3 27C3 13 10 2 20 2Z"/>';
+
+      const lotus =
+        '<path d="M20 1C27 11 38 21 36 34C34 44 27 49 20 49C13 49 6 44 4 34C2 21 13 11 20 1Z"/>';
+
+      const svg =
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 50">' +
+        '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">' +
+        '<stop offset="0" stop-color="' + c1 + '"/>' +
+        '<stop offset="1" stop-color="' + c2 + '"/>' +
+        '</linearGradient></defs>' +
+        '<g fill="url(#g)">' +
+        (kind === 'lotus' ? lotus : rose) +
+        '</g></svg>';
+
+      return 'url("data:image/svg+xml;utf8,' +
+        encodeURIComponent(svg) + '")';
     }
+
     function makePetals() {
-      const box = $('#petals'); box.innerHTML = '';
+      const box = $('#petals');
+      box.innerHTML = '';
+
       if (reduceMotion) return;
-      const roses = [['#f6bfca', '#d9657f'], ['#ee93a8', '#b93f5e'], ['#f9d3da', '#e38ca0'], ['#e0728b', '#a82f50'], ['#fbd9de', '#e59aab']];
-      const lotuses = [['#ffffff', '#f3a8c0'], ['#fff1f5', '#ec8fb0'], ['#fde0ea', '#e57ba3'], ['#ffffff', '#f7c1d4']];
-      const imgs = { rose: roses.map(c => petalSVG('rose', c[0], c[1])), lotus: lotuses.map(c => petalSVG('lotus', c[0], c[1])) };
-      // three depth layers: far = small, slow, faint · middle · near = big, quicker, soft-focus
-      const layers = [
-        { n: 46, size: [2.3, 3.6], t: [8.2, 9.6], op: .7, sway: 8, f: 'none' },
-        { n: 40, size: [3.8, 5.6], t: [7.0, 8.2], op: .93, sway: 14, f: 'none' },
-        { n: 22, size: [6.2, 8.8], t: [5.8, 6.9], op: 1, sway: 20, f: 'blur(1.1px) drop-shadow(0 .5cqw .8cqw rgba(110,30,50,.2))' }
+
+      const roses = [
+        ['#f6bfca', '#d9657f'],
+        ['#ee93a8', '#b93f5e'],
+        ['#f9d3da', '#e38ca0'],
+        ['#e0728b', '#a82f50']
       ];
-      const r = Math.random, rng = (a, b) => a + r() * (b - a), frag = document.createDocumentFragment();
-      layers.forEach(L => {
-        // spread evenly across the full width (one petal per slice, jittered), then shuffle the start order
-        const slots = Array.from({ length: L.n }, (_, k) => k).sort(() => r() - .5);
-        for (let k = 0; k < L.n; k++) {
-          const lotus = r() < .34, p = document.createElement('i'); p.className = 'petal';
-          const pick = lotus ? imgs.lotus : imgs.rose;
-          const x = ((slots[k] + r()) / L.n) * 106 - 4, sz = rng(L.size[0], L.size[1]) * (lotus ? 1.15 : 1);
-          const sw = a => ((r() * 2 - 1) * a).toFixed(1) + 'cqw', spin = () => ((r() < .5 ? -1 : 1) * (60 + r() * 280)).toFixed(0) + 'deg';
-          p.style.cssText = '--img:' + pick[(r() * pick.length) | 0] + ';--x:' + x.toFixed(1) + 'cqw;--s:' + sz.toFixed(2) + 'cqw;--r:' + (lotus ? 1.3 : 1.2) +
-            ';--t:' + rng(L.t[0], L.t[1]).toFixed(2) + 's;--dl:' + (k < L.n * .3 ? rng(0, .5) : rng(.3, 2.2)).toFixed(2) + 's;--op:' + L.op + ';filter:' + L.f +
-            ';--dx1:' + sw(L.sway * .6) + ';--dx2:' + sw(L.sway) + ';--dx3:' + sw(L.sway * 1.4) + ';--r1:' + spin() + ';--r2:' + spin() + ';--r3:' + spin();
+
+      const lotuses = [
+        ['#ffffff', '#f3a8c0'],
+        ['#fff1f5', '#ec8fb0'],
+        ['#fde0ea', '#e57ba3']
+      ];
+
+      const imgs = {
+        rose: roses.map(c => petalSVG('rose', c[0], c[1])),
+        lotus: lotuses.map(c => petalSVG('lotus', c[0], c[1]))
+      };
+
+      const layers = [
+        { n: 46, size: [2.3, 3.6], t: [8.2, 9.6], op: .7, sway: 8 },
+        { n: 40, size: [3.8, 5.6], t: [7, 8.2], op: .93, sway: 14 },
+        { n: 22, size: [6.2, 8.8], t: [5.8, 6.9], op: 1, sway: 20 }
+      ];
+
+      const random = Math.random;
+      const rng = (a, b) => a + random() * (b - a);
+      const frag = document.createDocumentFragment();
+
+      layers.forEach(layer => {
+        for (let k = 0; k < layer.n; k++) {
+          const isLotus = random() < .34;
+
+          const p = document.createElement('i');
+          p.className = 'petal';
+
+          const pick = isLotus ? imgs.lotus : imgs.rose;
+
+          const x = ((k + random()) / layer.n) * 106 - 4;
+
+          const size =
+            rng(layer.size[0], layer.size[1]) *
+            (isLotus ? 1.15 : 1);
+
+          const sway = amount =>
+            ((random() * 2 - 1) * amount).toFixed(1) + 'cqw';
+
+          const spin = () =>
+            ((random() < .5 ? -1 : 1) *
+              (60 + random() * 280)).toFixed(0) + 'deg';
+
+          p.style.cssText =
+            '--img:' + pick[(random() * pick.length) | 0] +
+            ';--x:' + x.toFixed(1) + 'cqw' +
+            ';--s:' + size.toFixed(2) + 'cqw' +
+            ';--r:' + (isLotus ? 1.3 : 1.2) +
+            ';--t:' + rng(layer.t[0], layer.t[1]).toFixed(2) + 's' +
+            ';--dl:' + rng(0, 2.2).toFixed(2) + 's' +
+            ';--op:' + layer.op +
+            ';--dx1:' + sway(layer.sway * .6) +
+            ';--dx2:' + sway(layer.sway) +
+            ';--dx3:' + sway(layer.sway * 1.4) +
+            ';--r1:' + spin() +
+            ';--r2:' + spin() +
+            ';--r3:' + spin();
+
           frag.appendChild(p);
         }
       });
+
       box.appendChild(frag);
-      setTimeout(() => { box.innerHTML = ''; }, 13000);     // longest petal: ~2 s stagger + ~9.5 s fall
+
+      setTimeout(() => {
+        box.innerHTML = '';
+      }, 13000);
     }
+
     function openScroll() {
       if (scrollCard.classList.contains('open')) return;
-      makePetals();                       // instant: petals start the moment the scroll opens
+
+      makePetals();
       measureScroll();
+
       scrollCard.classList.add('open');
+
       scrollEl.setAttribute('aria-expanded', 'true');
       scrollEl.setAttribute('aria-label', 'Wedding invitation');
-      scrollEl.style.cursor = 'default';
-      if (navigator.vibrate) navigator.vibrate(12);
-    }
-    // auto-unroll as soon as the guest scrolls to this card (tapping the scroll still works too)
-    let autoOpenT = null;
-    new IntersectionObserver(es => {
-      es.forEach(e => {
-        clearTimeout(autoOpenT);
-        if (e.isIntersecting && !scrollCard.classList.contains('open')) autoOpenT = setTimeout(openScroll, 900);
-      });
-    }, { threshold: .6 }).observe(scrollCard);
-    scrollEl.addEventListener('click', e => { if (e.target.closest('a,button')) return; openScroll(); });
-    scrollEl.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest('a,button')) { e.preventDefault(); openScroll(); } });
 
-    // date button -> "Add to Google Calendar" sheet (title, date, time and venue pre-filled)
+      scrollEl.style.cursor = 'default';
+
+      if (navigator.vibrate) {
+        navigator.vibrate(12);
+      }
+    }
+
+    let autoOpenT = null;
+
+    new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        clearTimeout(autoOpenT);
+
+        if (
+          entry.isIntersecting &&
+          !scrollCard.classList.contains('open')
+        ) {
+          autoOpenT = setTimeout(openScroll, 900);
+        }
+      });
+    }, {
+      threshold: .6
+    }).observe(scrollCard);
+
+    scrollEl.addEventListener('click', e => {
+      if (e.target.closest('a,button')) return;
+      openScroll();
+    });
+
+    scrollEl.addEventListener('keydown', e => {
+      if (
+        (e.key === 'Enter' || e.key === ' ') &&
+        !e.target.closest('a,button')
+      ) {
+        e.preventDefault();
+        openScroll();
+      }
+    });
+
+    /* CALENDAR */
+
     const calSheet = $('#calSheet');
+
     function googleCalUrl() {
-      const e = CONFIG.event, q = encodeURIComponent;
+      const e = CONFIG.event;
+      const q = encodeURIComponent;
+
       return 'https://calendar.google.com/calendar/render?action=TEMPLATE' +
         '&text=' + q(e.title) +
         '&dates=' + e.startLocal + '/' + e.endLocal +
         '&ctz=' + q(e.tz) +
         '&location=' + q(e.where) +
-        '&details=' + q('You are warmly invited to the wedding of Nithish Charan & Akhila.\nVenue map: ' + e.map);
+        '&details=' + q(
+          'You are warmly invited to ' +
+          e.title +
+          '.\nVenue map: ' +
+          e.map
+        );
     }
+
     function openCal() {
       $('#gcal').href = googleCalUrl();
-      calSheet.classList.add('show'); document.body.classList.add('noscroll');
-      requestAnimationFrame(() => requestAnimationFrame(() => calSheet.classList.add('vis')));
+
+      calSheet.classList.add('show');
+      document.body.classList.add('noscroll');
+
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          calSheet.classList.add('vis');
+        });
+      });
+
       $('#gcal').focus({ preventScroll: true });
     }
+
     function closeCal() {
-      calSheet.classList.remove('vis'); document.body.classList.remove('noscroll');
-      setTimeout(() => calSheet.classList.remove('show'), 320);
+      calSheet.classList.remove('vis');
+      document.body.classList.remove('noscroll');
+
+      setTimeout(() => {
+        calSheet.classList.remove('show');
+      }, 320);
+
       $('#datepill').focus({ preventScroll: true });
     }
-    $('#datepill').addEventListener('click', e => { e.stopPropagation(); openCal(); });
-    $('#calClose').addEventListener('click', closeCal);
-    calSheet.addEventListener('click', e => { if (e.target === calSheet) closeCal(); });
-    $('#gcal').addEventListener('click', () => setTimeout(closeCal, 400));
-    addEventListener('keydown', e => { if (e.key === 'Escape' && calSheet.classList.contains('show')) closeCal(); });
-    $('#icsBtn').addEventListener('click', () => {
-      const ev = CONFIG.event, esc = s => s.replace(/([,;])/g, '\\$1');
-      const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Wedding Invitation//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
-        'UID:wedding-nithish-akhila-20261224@invite', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]|\.\d{3}/g, ''),
-        'DTSTART:' + ev.startUTC, 'DTEND:' + ev.endUTC, 'SUMMARY:' + esc(ev.title), 'LOCATION:' + esc(ev.where),
-        'DESCRIPTION:' + esc('Wedding invitation. Map: ' + ev.map), 'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', 'DESCRIPTION:Wedding tomorrow', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
-      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
-      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'Nithish-Akhila-Wedding.ics';
-      document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 800);
+
+    $('#datepill').addEventListener('click', e => {
+      e.stopPropagation();
+      openCal();
     });
 
-    /* ---------- swipe rows: auto-slide, dots, pause while guest is interacting ---------- */
+    $('#calClose').addEventListener('click', closeCal);
+
+    calSheet.addEventListener('click', e => {
+      if (e.target === calSheet) closeCal();
+    });
+
+    $('#gcal').addEventListener('click', () => {
+      setTimeout(closeCal, 400);
+    });
+
+    addEventListener('keydown', e => {
+      if (
+        e.key === 'Escape' &&
+        calSheet.classList.contains('show')
+      ) {
+        closeCal();
+      }
+    });
+
+    $('#icsBtn').addEventListener('click', () => {
+      const ev = CONFIG.event;
+
+      const esc = s =>
+        s.replace(/([,;])/g, '\\$1');
+
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Wedding Invitation//EN',
+        'CALSCALE:GREGORIAN',
+        'METHOD:PUBLISH',
+        'BEGIN:VEVENT',
+        'UID:wedding-invitation@invite',
+        'DTSTAMP:' +
+          new Date().toISOString()
+            .replace(/[-:]|\.\d{3}/g, ''),
+        'DTSTART:' + ev.startUTC,
+        'DTEND:' + ev.endUTC,
+        'SUMMARY:' + esc(ev.title),
+        'LOCATION:' + esc(ev.where),
+        'DESCRIPTION:' + esc(
+          'Wedding invitation. Map: ' + ev.map
+        ),
+        'BEGIN:VALARM',
+        'TRIGGER:-P1D',
+        'ACTION:DISPLAY',
+        'DESCRIPTION:Wedding tomorrow',
+        'END:VALARM',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([ics], {
+        type: 'text/calendar;charset=utf-8'
+      });
+
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'Wedding-Invitation.ics';
+
+      document.body.appendChild(a);
+      a.click();
+
+      setTimeout(() => {
+        URL.revokeObjectURL(a.href);
+        a.remove();
+      }, 800);
+    });
+
+    /* ENGAGEMENT PHOTOS */
+
+    const photoRow = $('#photoRow');
+    const photoCount = $('#photoCount');
+
+    let loadedPhotos = 0;
+
+    const camSVG =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">' +
+      '<path d="M4 8.5A2.5 2.5 0 016.5 6H8l1.3-2h5.4L16 6h1.5A2.5 2.5 0 0120 8.5v8a2.5 2.5 0 01-2.5 2.5h-11A2.5 2.5 0 014 16.5z"/>' +
+      '<circle cx="12" cy="12.4" r="3.4"/>' +
+      '</svg>';
+
+    function updateCount() {
+      const items = [...photoRow.children];
+
+      if (!items.length) {
+        photoCount.textContent = '0 / 0';
+        return;
+      }
+
+      const step = items.length > 1
+        ? items[1].offsetLeft - items[0].offsetLeft
+        : 1;
+
+      const i = Math.max(
+        0,
+        Math.min(
+          items.length - 1,
+          Math.round(photoRow.scrollLeft / step)
+        )
+      );
+
+      photoCount.textContent =
+        (i + 1) + ' / ' + items.length;
+    }
+
     function autoRow(row, ms, onIndex) {
-      const items = [...row.children]; let idx = 0, timer = null, idleUntil = 0, visible = false;
-      const step = () => items.length > 1 ? items[1].offsetLeft - items[0].offsetLeft : 1;
-      const current = () => Math.max(0, Math.min(items.length - 1, Math.round(row.scrollLeft / step())));
-      const goto = i => { row.scrollTo({ left: i * step(), behavior: reduceMotion ? 'auto' : 'smooth' }); };
-      const touched = () => { idleUntil = Date.now() + CONFIG.idleResumeMs; };
-      ['pointerdown', 'touchstart', 'wheel', 'keydown'].forEach(t => row.addEventListener(t, touched, { passive: true }));
-      row.addEventListener('scroll', () => { idx = current(); onIndex && onIndex(idx); }, { passive: true });
-      new IntersectionObserver(es => { visible = es[0].isIntersecting; }, { threshold: .55 }).observe(row);
+      let idleUntil = 0;
+      let visible = false;
+
+      const current = () => {
+        const items = [...row.children];
+
+        if (items.length < 2) return 0;
+
+        const step =
+          items[1].offsetLeft - items[0].offsetLeft;
+
+        return Math.max(
+          0,
+          Math.min(
+            items.length - 1,
+            Math.round(row.scrollLeft / step)
+          )
+        );
+      };
+
+      const goto = i => {
+        const items = [...row.children];
+
+        if (items.length < 2) return;
+
+        const step =
+          items[1].offsetLeft - items[0].offsetLeft;
+
+        row.scrollTo({
+          left: i * step,
+          behavior: reduceMotion ? 'auto' : 'smooth'
+        });
+      };
+
+      const touched = () => {
+        idleUntil = Date.now() + CONFIG.idleResumeMs;
+      };
+
+      ['pointerdown', 'touchstart', 'wheel', 'keydown']
+        .forEach(type => {
+          row.addEventListener(type, touched, {
+            passive: true
+          });
+        });
+
+      row.addEventListener('scroll', () => {
+        if (onIndex) onIndex(current());
+      }, {
+        passive: true
+      });
+
+      new IntersectionObserver(entries => {
+        visible = entries[0].isIntersecting;
+      }, {
+        threshold: .55
+      }).observe(row);
+
       if (ms > 0 && !reduceMotion) {
-        timer = setInterval(() => {
-          if (!visible || document.hidden || Date.now() < idleUntil) return;
-          if (row.dataset.noauto) return;
-          goto((current() + 1) % items.length);
+        setInterval(() => {
+          const count = row.children.length;
+
+          if (
+            !visible ||
+            document.hidden ||
+            Date.now() < idleUntil ||
+            row.dataset.noauto ||
+            count < 2
+          ) return;
+
+          goto((current() + 1) % count);
         }, ms);
       }
-      onIndex && onIndex(0);
+
+      if (onIndex) onIndex(0);
+
       return { goto };
     }
-    // const celebDots = $$('#celebDots i');
-    // autoRow($('#celebRow'), CONFIG.celebAutoSlideMs, i => celebDots.forEach((d, k) => d.classList.toggle('on', k === i)));
 
-    /* ---------- 6 · ENGAGEMENT PHOTOS (empty marked frames until photos are added) ---------- */
-    const photoRow = $('#photoRow'), photoCount = $('#photoCount');
-    const camSVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A2.5 2.5 0 016.5 6H8l1.3-2h5.4L16 6h1.5A2.5 2.5 0 0120 8.5v8a2.5 2.5 0 01-2.5 2.5h-11A2.5 2.5 0 014 16.5z"/><circle cx="12" cy="12.4" r="3.4"/></svg>';
-    let loadedPhotos = 0;
     for (let n = 1; n <= CONFIG.photoCount; n++) {
-      const f = document.createElement('div'); f.className = 'frame empty';
-      f.innerHTML = `<div class="ph">${camSVG}<b>Photo ${n}</b><span>Empty frame — add your photo as</span><code>${CONFIG.photoFolder}${n}.jpg</code></div>`;
+      const f = document.createElement('div');
+
+      f.className = 'frame empty';
+
+      f.innerHTML =
+        `<div class="ph">
+          ${camSVG}
+          <b>Photo ${n}</b>
+          <span>Empty frame - add your photo as</span>
+          <code>${CONFIG.photoFolder}${n}.jpg</code>
+        </div>`;
+
       photoRow.appendChild(f);
+
       (function tryExt(k) {
         if (k >= CONFIG.photoExts.length) return;
-        const src = `${CONFIG.photoFolder}${n}.${CONFIG.photoExts[k]}`, im = new Image();
+
+        const src =
+          `${CONFIG.photoFolder}${n}.${CONFIG.photoExts[k]}`;
+
+        const im = new Image();
+
         im.onload = () => {
-          f.className = 'frame'; f.innerHTML = ''; im.alt = `Engagement photo ${n}`; im.decoding = 'async'; f.appendChild(im); loadedPhotos++;
+          f.className = 'frame';
+          f.innerHTML = '';
+
+          im.alt = `Engagement photo ${n}`;
+          im.decoding = 'async';
+
+          f.appendChild(im);
+
+          loadedPhotos++;
           updateCount();
+
+          if (loadedPhotos > 0) {
+            delete photoRow.dataset.noauto;
+          }
         };
+
         im.onerror = () => tryExt(k + 1);
+
         im.src = src;
       })(0);
     }
-    function updateCount() { const i = Math.min(CONFIG.photoCount - 1, Math.round(photoRow.scrollLeft / (photoRow.children[1].offsetLeft - photoRow.children[0].offsetLeft))); photoCount.textContent = (i + 1) + ' / ' + CONFIG.photoCount; }
-    const photoCtl = autoRow(photoRow, CONFIG.photoAutoSlideMs, () => updateCount());
-    // only auto-slide once at least one real photo is in place
-    photoRow.dataset.noauto = '1';
-    new MutationObserver(() => { if (loadedPhotos > 0) delete photoRow.dataset.noauto; }).observe(photoRow, { childList: true, subtree: true });
 
+    photoRow.dataset.noauto = '1';
+
+    autoRow(
+      photoRow,
+      CONFIG.photoAutoSlideMs,
+      updateCount
+    );
+
+    /* BACKGROUND MUSIC */
 
     (function () {
-      var SRC = 'music/music.m4a';   // change if your file name/path is different
-      var VOLUME = 0.8;                 // ignored by iPhone (it always uses the phone's volume buttons)
-      var DEBUG = true;                // true = shows small error messages on screen; set false after testing
+      const audio = $('#bgm');
+      const btn = $('#music');
+      const hint = $('#musicTip');
 
-      var userOff = false;
-      var playing = false;
-      var unlocked = false;
+      let playing = false;
+      let userOff = false;
+      let unlocked = false;
+      let wasPlaying = false;
 
-      // ---- audio element ----
-      var audio = document.createElement('audio');
-      audio.src = SRC;
-      audio.loop = true;
-      audio.preload = 'auto';
-      audio.setAttribute('playsinline', '');
-      audio.setAttribute('webkit-playsinline', '');
-      audio.volume = VOLUME;
-      document.body.appendChild(audio);
+      audio.volume = CONFIG.musicVolume;
 
-      // ---- button ----
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.setAttribute('aria-label', 'Toggle music');
-      btn.style.cssText =
-        'position:fixed;top:12px;right:12px;z-index:2147483647;width:44px;height:44px;' +
-        'border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(0,0,0,.55);' +
-        'color:#fff;font-size:20px;line-height:1;cursor:pointer;padding:0;' +
-        '-webkit-tap-highlight-color:transparent;';
-      document.body.appendChild(btn);
-
-      // ---- hint next to button ----
-      var hint = document.createElement('div');
-      hint.textContent = 'Tap for music \u266A';
-      hint.style.cssText =
-        'position:fixed;top:20px;right:64px;z-index:2147483647;padding:4px 10px;border-radius:14px;' +
-        'background:rgba(0,0,0,.55);color:#fff;font:12px sans-serif;display:none;pointer-events:none;';
-      document.body.appendChild(hint);
-
-      // ---- small on-screen message (for testing) ----
-      function toast(msg) {
-        if (!DEBUG) return;
-        var t = document.createElement('div');
-        t.textContent = msg;
-        t.style.cssText =
-          'position:fixed;left:10px;right:10px;bottom:20px;z-index:2147483647;padding:10px 12px;' +
-          'border-radius:10px;background:rgba(160,0,0,.9);color:#fff;font:13px sans-serif;text-align:center;';
-        document.body.appendChild(t);
-        setTimeout(function () { t.remove(); }, 7000);
-      }
+      btn.hidden = false;
 
       function update() {
-        btn.textContent = playing ? '\uD83D\uDD0A' : '\uD83D\uDD07';
-        if (playing) hint.style.display = 'none';
+        btn.classList.toggle('on', playing);
+
+        btn.setAttribute(
+          'aria-pressed',
+          String(playing)
+        );
+
+        btn.setAttribute(
+          'aria-label',
+          playing ? 'Turn music off' : 'Turn music on'
+        );
+
+        hint.classList.toggle(
+          'show',
+          !playing && !userOff && !unlocked
+        );
       }
 
-      // ---- play (must be called directly inside a tap on iPhone) ----
-      function startPlay(fromTap) {
+      function startPlay() {
         try {
-          var p = audio.play();
+          const p = audio.play();
 
           if (p && p.catch) {
-            p.catch(function (err) {
+            p.catch(() => {
               playing = false;
               update();
-
-              // Silently ignore playback errors
-              // No error messages shown to guests
             });
           }
         } catch (e) {
@@ -2634,71 +2820,395 @@
         }
       }
 
-      audio.addEventListener('playing', function () { playing = true; unlocked = true; update(); });
-      audio.addEventListener('pause', function () { playing = false; update(); });
-      audio.addEventListener('error', function () {
-        var code = audio.error ? audio.error.code : '?';
-        toast('Music file problem (code ' + code + '). Check ' + SRC + ' exists and is a real mp3/m4a.');
-        if (!DEBUG) btn.style.display = 'none';
+      audio.addEventListener('playing', () => {
+        playing = true;
+        unlocked = true;
+        update();
       });
 
-      // ---- first real tap anywhere starts the music ----
-      // iPhone only accepts touchend/click as a "real tap" (scrolling or touchstart does not count)
+      audio.addEventListener('pause', () => {
+        playing = false;
+        update();
+      });
+
       function onTap(e) {
         if (unlocked || userOff) return;
         if (btn.contains(e.target)) return;
-        startPlay(true);
+
+        startPlay();
       }
+
       document.addEventListener('touchend', onTap, true);
       document.addEventListener('click', onTap, true);
 
-      // ---- button toggles on/off ----
-      btn.addEventListener('click', function (e) {
+      btn.addEventListener('click', e => {
         e.stopPropagation();
+
         if (playing) {
           userOff = true;
           audio.pause();
         } else {
           userOff = false;
-          startPlay(true);
+          startPlay();
         }
       });
 
-      // ---- pause when app is hidden, resume when back ----
-      var wasPlaying = false;
-      document.addEventListener('visibilitychange', function () {
+      document.addEventListener('visibilitychange', () => {
         if (document.hidden) {
           wasPlaying = playing;
-          if (playing) audio.pause();
+
+          if (playing) {
+            audio.pause();
+          }
         } else if (wasPlaying && !userOff) {
-          startPlay(false);
+          startPlay();
         }
       });
 
       update();
-      startPlay(false);   // try on load (works on desktop/Android, iPhone will wait for the first tap)
+      startPlay();
     })();
 
-    /* ---------- layout housekeeping ---------- */
-    function layout() { fitAll(); measureScroll(); }
-    addEventListener('resize', () => { clearTimeout(layout.t); layout.t = setTimeout(layout, 120); });
-    (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(layout);
-    addEventListener('load', layout);
-    layout();
-    function updateCoupleInitials() {
- const names = document.querySelectorAll('.nm');
- const groom = names[0]?.textContent.trim() || '';
- const bride = names[1]?.textContent.trim() || '';
- const initials = document.getElementById('coupleInitials');
- if (initials) {
-   initials.textContent =
-     (groom[0] || '').toUpperCase() + ' ' +
-     (bride[0] || '').toUpperCase();
- }
-}
-updateCoupleInitials();
-  </script>
-<script type="module" src="invitation.js"></script>
-</body>
+    /* LAYOUT */
 
+    function layout() {
+      fitAll();
+      measureScroll();
+    }
+
+    addEventListener('resize', () => {
+      clearTimeout(layout.t);
+      layout.t = setTimeout(layout, 120);
+    });
+
+    (document.fonts && document.fonts.ready
+      ? document.fonts.ready
+      : Promise.resolve()
+    ).then(layout);
+
+    addEventListener('load', layout);
+
+    layout();
+
+  </script>
+
+  <!-- FIREBASE INVITATION LOADING -->
+  <!-- This replaces the separate invitation.js file -->
+
+  <script type="module">
+
+    import {
+      initializeApp
+    } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js';
+
+    import {
+      getFirestore,
+      doc,
+      getDoc
+    } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
+
+    import {
+      firebaseConfig
+    } from './firebase-config.js';
+
+    const id = new URLSearchParams(location.search).get('invite');
+
+    if (id) {
+      const error = document.createElement('div');
+
+      error.style.cssText =
+        'position:sticky;top:0;z-index:999;' +
+        'background:#fbf5e6;padding:10px;' +
+        'text-align:center;font:16px Georgia';
+
+      error.textContent = 'Loading invitation…';
+
+      document.body.prepend(error);
+
+      try {
+        const db = getFirestore(
+          initializeApp(firebaseConfig)
+        );
+
+        const snap = await getDoc(
+          doc(db, 'invitations', id)
+        );
+
+        if (!snap.exists() || !snap.data().published) {
+          throw Error('Invitation not found or not published');
+        }
+
+        const d = snap.data();
+
+        const put = (sel, value) => {
+          const e = document.querySelector(sel);
+
+          if (
+            e &&
+            value !== undefined &&
+            value !== null
+          ) {
+            e.textContent = value;
+          }
+        };
+
+        const link = (sel, value) => {
+          const e = document.querySelector(sel);
+
+          if (
+            e &&
+            /^https:\/\//.test(value || '')
+          ) {
+            e.href = value;
+          }
+        };
+
+        /* COUPLE NAMES */
+
+        const names =
+          document.querySelectorAll('#s2 h2.nm');
+
+        if (names[0]) {
+          names[0].textContent = d.groom || '';
+        }
+
+        if (names[1]) {
+          names[1].textContent = d.bride || '';
+        }
+
+        /* DYNAMIC MONOGRAM */
+
+        updateCoupleInitials();
+
+        /* BLESSINGS */
+
+        const bless =
+          document.querySelectorAll('.blessing .bl-nm');
+
+        if (bless[0]) {
+          bless[0].textContent = d.blessing1 || '';
+        }
+
+        if (bless[1]) {
+          bless[1].textContent = d.blessing2 || '';
+        }
+
+        /* DATE AND TIME */
+
+        put('#datepill .date-text', d.dateLabel);
+        put('#datepill .t', d.timeLabel);
+
+        /* VENUE */
+
+        put('#s2 .venue b', d.venue);
+        put('#s2 .venue span', d.address);
+
+        link('#s2 .venue', d.map);
+
+        /* EVENTS */
+
+        const rows =
+          document.querySelectorAll('#s8 .vn');
+
+        (d.events || []).forEach((ev, i) => {
+          const r = rows[i];
+
+          if (!r) return;
+
+          const set = (sel, val) => {
+            const e = r.querySelector(sel);
+
+            if (e && val != null) {
+              e.textContent = val;
+            }
+          };
+
+          set('.dtile em', ev.month);
+          set('.dtile b', ev.day);
+          set('.dtile span', ev.weekday);
+
+          set('.tx h3', ev.title);
+          set('.tx .tm', ev.time);
+          set('.tx .pl', ev.place);
+
+          const a = r.querySelector('a.map');
+
+          if (
+            a &&
+            /^https:\/\//.test(ev.map || '')
+          ) {
+            a.href = ev.map;
+          }
+        });
+
+        /* CALENDAR DETAILS */
+
+        put(
+          '#calSheet h3',
+          `Wedding of ${d.groom} & ${d.bride}`
+        );
+
+        const calendarRows =
+          document.querySelectorAll('#calSheet .rw');
+
+        if (calendarRows[0]) {
+          const span =
+            calendarRows[0].querySelector('span');
+
+          if (span) {
+            span.textContent = d.dateLabel || '';
+
+            const small =
+              document.createElement('small');
+
+            small.textContent =
+              `${d.timeLabel || ''} onwards`;
+
+            span.appendChild(small);
+          }
+        }
+
+        if (calendarRows[1]) {
+          const span =
+            calendarRows[1].querySelector('span');
+
+          if (span) {
+            span.textContent = d.venue || '';
+
+            const small =
+              document.createElement('small');
+
+            small.textContent = d.address || '';
+
+            span.appendChild(small);
+          }
+        }
+
+        /* SPECIAL THANKS */
+
+        put(
+          '.credit .thanks',
+          `Special Thanks to ${d.groom} & ${d.bride}`
+        );
+
+        document.title =
+          `${d.groom} & ${d.bride} · Wedding Invitation`;
+
+        /* CALENDAR CONFIGURATION */
+
+        if (d.startLocal) {
+          const start = new Date(d.startLocal);
+
+          if (!isNaN(start.getTime())) {
+            const end = new Date(
+              start.getTime() + 4 * 3600000
+            );
+
+            const fmt = x =>
+              x.toISOString()
+                .replace(/[-:]/g, '')
+                .replace(/\.\d{3}/, '');
+
+            const localFmt = x => {
+              const parts = new Intl.DateTimeFormat(
+                'en-GB',
+                {
+                  timeZone: 'Asia/Kolkata',
+                  year: 'numeric',
+                  month: '2-digit',
+                  day: '2-digit',
+                  hour: '2-digit',
+                  minute: '2-digit',
+                  second: '2-digit',
+                  hourCycle: 'h23'
+                }
+              ).formatToParts(x);
+
+              const get = type =>
+                parts.find(p => p.type === type)?.value || '';
+
+              return get('year') +
+                get('month') +
+                get('day') +
+                'T' +
+                get('hour') +
+                get('minute') +
+                get('second');
+            };
+
+            CONFIG.event = {
+              title:
+                `Wedding of ${d.groom} & ${d.bride}`,
+
+              where:
+                `${d.venue}, ${d.address}`,
+
+              map: d.map || '',
+
+              startLocal: localFmt(start),
+              endLocal: localFmt(end),
+
+              tz: 'Asia/Kolkata',
+
+              startUTC: fmt(start),
+              endUTC: fmt(end)
+            };
+          }
+        }
+
+        /* ENGAGEMENT PHOTOS */
+
+        if (d.photos?.length) {
+          const row =
+            document.querySelector('#photoRow');
+
+          if (row) {
+            row.innerHTML = '';
+
+            d.photos.forEach((url, i) => {
+              if (!/^https:\/\//.test(url)) return;
+
+              const f = document.createElement('div');
+              f.className = 'frame';
+
+              const im = document.createElement('img');
+
+              im.src = url;
+              im.alt = `Engagement photo ${i + 1}`;
+
+              f.appendChild(im);
+              row.appendChild(f);
+            });
+
+            if (row.children.length > 0) {
+              delete row.dataset.noauto;
+            }
+
+            const count =
+              document.querySelector('#photoCount');
+
+            if (count) {
+              count.textContent =
+                row.children.length
+                  ? `1 / ${row.children.length}`
+                  : '0 / 0';
+            }
+          }
+        }
+
+        error.remove();
+
+        setTimeout(() => {
+          layout();
+        }, 100);
+
+      } catch (e) {
+        error.textContent =
+          e.message || 'Could not load invitation';
+      }
+    }
+
+  </script>
+
+</body>
 </html>
