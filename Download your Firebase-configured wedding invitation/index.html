@@ -1982,7 +1982,7 @@
       aria-label="Tap to open the invitation scroll" style="--d:.3s">
       <img class="rod rod-top" src="images/scroll-rod-top.webp" alt="" decoding="async">
       <div class="paper" id="paper">
-        <img class="mono" src="images/monogram.webp" alt="N A monogram" decoding="async">
+        <div class="mono" id="coupleInitials">N A</div>
         <div class="reveal" id="reveal">
           <p class="lbl" style="--k:0">Wedding Invitation</p>
           <h2 class="nm" style="--k:1" data-fit="0.9">Nithish Charan</h2>
@@ -2685,6 +2685,18 @@
     (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(layout);
     addEventListener('load', layout);
     layout();
+    function updateCoupleInitials() {
+ const names = document.querySelectorAll('.nm');
+ const groom = names[0]?.textContent.trim() || '';
+ const bride = names[1]?.textContent.trim() || '';
+ const initials = document.getElementById('coupleInitials');
+ if (initials) {
+   initials.textContent =
+     (groom[0] || '').toUpperCase() + ' ' +
+     (bride[0] || '').toUpperCase();
+ }
+}
+updateCoupleInitials();
   </script>
 <script type="module" src="invitation.js"></script>
 </body>
