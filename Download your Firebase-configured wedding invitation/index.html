@@ -853,24 +853,6 @@
       color: var(--gold);
     }
 
-    .album-credit {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 144cqw;
-
-      text-align: center;
-      font-style: italic;
-      font-size: 3.5cqw;
-      color: var(--ink-soft);
-    }
-
-    .album-credit a {
-      color: var(--gold);
-      text-decoration: none;
-      border-bottom: .2cqw solid var(--gold-soft);
-    }
-
     /* VENUES */
 
     .venue-card .vhead {
@@ -1030,11 +1012,11 @@
       color: var(--gold);
     }
 
-    /* FINAL CREDIT CARD */
+    /* PAGE 5: GIFT REGISTRY ONLY */
 
     .credit .gift-invite {
       position: absolute;
-      top: 14cqw;
+      top: 45cqw;
       left: 8cqw;
       right: 8cqw;
       z-index: 3;
@@ -1077,124 +1059,22 @@
       text-decoration: none;
     }
 
-    .credit .eb {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 61cqw;
-
-      margin: 0;
-      text-align: center;
-      font-size: 3.1cqw;
-      letter-spacing: .26em;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-
-    .credit h2 {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 67cqw;
-
-      margin: 0;
-      text-align: center;
-      font-family: var(--display);
-      font-size: 6.2cqw;
-      font-weight: 400;
-      line-height: 1.12;
-    }
-
-    .credit .pitch {
-      position: absolute;
-      left: 9cqw;
-      right: 9cqw;
-      top: 84cqw;
-
-      margin: 0;
-      text-align: center;
-      font-style: italic;
-      font-size: 3.5cqw;
-      line-height: 1.3;
-    }
-
-    .credit .btn {
-      position: absolute;
-      left: 0;
-      right: 0;
-
-      width: max-content;
-      margin: 0 auto;
-
-      display: flex;
-      align-items: center;
-      gap: 2.4cqw;
-
-      padding: 3cqw 6.6cqw;
-      border-radius: 99cqw;
-
-      border: .3cqw solid #b79a70;
-      background: rgba(236,224,202,.85);
-
-      text-decoration: none;
-      font-size: 4.8cqw;
-      font-weight: 600;
-
-      box-shadow:
-        0 .8cqw 2.2cqw rgba(120,90,40,.18);
-    }
-
-    .credit .btn svg {
-      width: 5cqw;
-      height: 5cqw;
-      color: var(--gold);
-    }
-
-    .credit .ig {
-      top: 109cqw;
-    }
-
-    .credit .call {
-      top: 122cqw;
-    }
-
-    .credit .wa {
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 135cqw;
-
-      margin: 0;
-      text-align: center;
-      font-size: 3.2cqw;
-      font-style: italic;
-    }
-
-    .credit .wa a {
-      color: var(--gold);
-      text-decoration: none;
-      border-bottom: .2cqw solid var(--gold-soft);
-    }
-
     .credit .thanks {
       position: absolute;
-      top: 145cqw;
+      top: 112cqw;
       left: 0;
       right: 0;
 
+      width: 100%;
+      margin: 0;
+
       text-align: center;
-      font-size: 3cqw;
+      font-family: var(--text);
+      font-size: 3.8cqw;
       font-style: italic;
+      font-weight: 500;
       color: var(--gold);
       z-index: 5;
-    }
-
-    .credit .eb,
-    .credit h2,
-    .credit .pitch,
-    .credit .btn,
-    .credit .wa {
-      z-index: 3;
     }
 
     /* CALENDAR SHEET */
@@ -1707,7 +1587,6 @@
       style="top:137.5cqw">
     </div>
 
-
   </section>
 
   <!-- PAGE 4: VENUES -->
@@ -1903,11 +1782,11 @@
 
   </section>
 
-  <!-- PAGE 5: GIFT REGISTRY AND PHOTOGRAPHY -->
+  <!-- PAGE 5: GIFT REGISTRY ONLY -->
 
   <section class="card credit"
     id="credit"
-    aria-label="Gift registry and photography">
+    aria-label="Wedding gift registry">
 
     <img class="art a a-growr"
       style="right:0;top:0;width:40cqw;--d:.1s"
@@ -1923,6 +1802,8 @@
       style="left:71.3cqw;bottom:.26cqw;width:22.3cqw;--d:.9s"
       src="images/lotus-right.webp"
       alt="">
+
+    <!-- GIFT REGISTRY -->
 
     <div class="gift-invite a a-rise" style="--d:.3s">
 
@@ -1947,82 +1828,9 @@
 
     </div>
 
-    <p class="eb a a-rise" style="--d:.5s">
-      The eye behind the frames
-    </p>
+    <!-- SPECIAL THANKS -->
 
-    <h2 class="a a-rise" style="--d:.7s">
-      Photography<br>&amp; Invitations
-    </h2>
-
-    <p class="pitch a a-rise" style="--d:.9s">
-
-      <span style="font-size:1.6em">
-        Sumanth Burla
-      </span>
-
-      <br>
-
-      For engagement, wedding stories,
-      and digital invitations just like this one.
-      Do reach out!
-
-    </p>
-
-    <a class="btn ig a a-rise"
-      style="--d:1.1s"
-      href="https://www.instagram.com/__samography?gwpx=bXltcGlvd244bzg3"
-      target="_blank"
-      rel="noopener noreferrer">
-
-      <svg viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.6">
-
-        <rect x="3.5" y="3.5"
-          width="17" height="17" rx="5"/>
-
-        <circle cx="12" cy="12" r="4"/>
-
-      </svg>
-
-      __samography
-
-    </a>
-
-    <a class="btn call a a-rise"
-      style="--d:1.3s"
-      href="tel:+918125356545">
-
-      <svg viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.6">
-
-        <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>
-
-      </svg>
-
-      +91 8125 356545
-
-    </a>
-
-    <p class="wa a a-fade" style="--d:1.5s">
-
-      or
-
-      <a href="https://wa.me/918125356545?text=Hi%2C%20I%20saw%20Nithish%20%26%20Akhila%27s%20invitation%20and%20would%20love%20one%20like%20it"
-        target="_blank"
-        rel="noopener noreferrer">
-
-        message me on WhatsApp
-
-      </a>
-
-    </p>
-
-    <p class="thanks a a-fade" style="--d:1.7s">
+    <p class="thanks a a-fade" style="--d:.7s">
       Special Thanks to Nithish &amp; Akhila
     </p>
 
