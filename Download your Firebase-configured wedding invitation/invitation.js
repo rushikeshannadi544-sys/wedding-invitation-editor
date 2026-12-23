@@ -12,6 +12,12 @@ if(id){
   
   // Use explicit h2 order, independent of paragraph placement.
   const names=document.querySelectorAll('#s2 h2.nm');if(names[0])names[0].textContent=d.groom||'';if(names[1])names[1].textContent=d.bride||'';
+  const initials = document.getElementById('coupleInitials');
+if (initials) {
+ initials.textContent =
+   (d.groom || '').trim().charAt(0).toUpperCase() + ' ' +
+   (d.bride || '').trim().charAt(0).toUpperCase();
+}
   const bless=document.querySelectorAll('.blessing .bl-nm');if(bless[0])bless[0].textContent=d.blessing1||'';if(bless[1])bless[1].textContent=d.blessing2||'';
   put('#datepill .d',d.dateLabel);put('#datepill .t',d.timeLabel);
   put('#s2 .venue b',d.venue);put('#s2 .venue span',d.address);link('#s2 .venue',d.map);
